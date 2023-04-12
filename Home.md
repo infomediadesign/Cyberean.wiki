@@ -4,6 +4,6 @@
 
 On the subsequent pages you'll find the GDD, planning notes and everything else that we, group 8 aka _the big moles_, thought would fit in here.
 
-#### What's Cyberean anyways?
+_#### What's_ Cyberean _anyways?_
 
 Cyberean is a 'Boulder Dash'-like game developed as a second semester student project at SRH Hochschule Heidelberg. It features additional and/or altered mechanics through a cyberpunk/cyberspace setting, as well as an original soundtrack.
