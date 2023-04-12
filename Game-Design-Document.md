@@ -1,3 +1,7 @@
+> ## Vision Statement
+
+> PLACEHOLDER
+
 # I Core Concept
 
 # II Setting & Story
