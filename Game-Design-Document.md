@@ -1,6 +1,6 @@
 > ## Vision Statement
 
-> **_Cyberean_** aims to be a short - but hopefully fun - pixel art puzzle game modelled after and expanding on the classic _Boulder Dash_ (1984), the gameplay taking place in a 'slavonicised' cyberspace. It also puts heavy emphasis on its artistic design, both in graphics and audio.
+> **_Cyberean_** aims to be a short - hopefully fun - pixel art puzzle game modelled after and expanding on the classic _Boulder Dash_ (1984). _**Cyberean **_takes place in a 'slavonicised' cyberspace, in which the player has to overcome certain obstacles, in order to pursue their goal - changing the course of the country's fate. The game heavily emphasises its artistic design, both in graphics and audio, featuring its own and unique soundtrack.
 
 # I Core Concept
 
