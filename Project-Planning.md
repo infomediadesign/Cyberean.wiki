@@ -1,4 +1,4 @@
-# The Team
+# Team
 
 **Selina Andric**
 > Organisation & Art Direction
