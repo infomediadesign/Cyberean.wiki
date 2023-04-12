@@ -1,4 +1,4 @@
-### Greetings, summoner!
+**Greetings, summoner!**
 
 ## _Welcome to the projektarbeit-ii-gruppe-8_ / Cyberean _game wiki!_
 
