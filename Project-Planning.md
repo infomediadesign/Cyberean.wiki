@@ -27,4 +27,8 @@
 
 ## Artistic
 
+### Graphics
+
+### Audio / Music
+
 ## Conceptual
