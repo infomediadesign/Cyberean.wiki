@@ -1,6 +1,6 @@
 **Greetings, summoner!**
 
-# _Welcome to the projektarbeit-ii-gruppe-8_ / Cyberean _game wiki!_
+# _Welcome to the projektarbeit-II-gruppe-8_ / Cyberean _game wiki!_
 
 On the subsequent pages you'll find the GDD, planning notes and everything else that we, group 8 aka _the big moles_, thought would fit in here.
 
