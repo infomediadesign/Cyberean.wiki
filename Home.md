@@ -6,4 +6,4 @@ On the subsequent pages you'll find the GDD, planning notes and everything else 
 
 #### What's Cyberean anyways?
 
-Cyberean is a 'Boulder Dash'-like game developed as a second semester student project at SRH Hochschule Heidelberg. It features additional and/or altered mechanics through a cyberpunk/cyberspace setting as well as an original soundtrack.
+Cyberean is a 'Boulder Dash'-like game developed as a second semester student project at SRH Hochschule Heidelberg. It features additional and/or altered mechanics through a cyberpunk/cyberspace setting, as well as an original soundtrack.
