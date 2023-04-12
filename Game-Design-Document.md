@@ -32,6 +32,22 @@
 
 # V User Interface
 
-## V.1 Conceptual
+## V.1 Graphical
 
-## V.2 Realisation
+## V.2 Audio
+
+### V.2.1 Cues & Feedback
+
+### V.2.2 The Music
+
+# VI Technicalities
+
+## VI.1 Specs
+
+## VI.2 Target Systems
+
+# VII Market Analysis
+
+## VII.1 Target Audience
+
+## VII.2 Selling Points
