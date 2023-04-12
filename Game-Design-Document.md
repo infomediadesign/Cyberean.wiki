@@ -50,7 +50,7 @@
 
 ## VI.2 Target Systems
 
-# VII Market Analysis
+# VII Market Prospects
 
 ## VII.1 Target Audience
 
