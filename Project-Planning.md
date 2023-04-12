@@ -43,3 +43,5 @@ Mechanics - especially enemy design - are to be kept relatively simple; complexi
 ## Conceptual
 
 Conceptualising will be mostly done via text editor and the GitHub wiki.
+
+# Protocol
