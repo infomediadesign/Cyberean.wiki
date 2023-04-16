@@ -21,12 +21,13 @@ _also known as 'the big moles'_:
 
 We aim for 4 distinct levels, each featuring a unique soundtrack and environment (at least via changes in colouring and some tile & enemy designs).
 Additionally, a main menu screen featuring links to a distinct level selection screen and an in-game music library is planned.
+To tell the story, a small variety of dialogue with accompanying 'high res' pixel art (charakter) artworks is also envisaged.
 
 _In the unlikely event of left-over time, an additional 'boss level' could be designed and implemented._
 
 Each level must be limited to the dimensions of a single screen (no scrolling), but shall make proper use of the given space to ensure a certain quantity of 'playable' content and therefor game length.
 
-Mechanics - especially enemy design - are to be kept relatively simple; complexity and a sense of 'challenge' shall be the result of appropriate level design.
+Mechanics are to be kept relatively simple; complexity and a sense of 'challenge' shall be the result of appropriate level design.
 
 # Time Schedule
 
