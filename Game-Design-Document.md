@@ -27,6 +27,8 @@ Each level, you recover the signature song of one of your former partners in cri
 
 # III Visual Style
 
+**[Киберпанк]** 
+
 ## III.1 Conceptual
 
 ## III.2 Practical
@@ -114,4 +116,8 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 ## VII.1 Target Audience
 
+The game doesn't necessarily 'target' a specific audience group, but it's supposed to create special interest among indie game and pixel art fans in general, possibly increased for those with a faible for cyberpunk, original MIDI music, retro enthusiasts and/or puzzlers.
+
 ## VII.2 Selling Points
+
+[UNIQUE SETTING with appropriate ART & MUSIC] [SHORT BUT ENGAGING STORY (that doesn't take itself _too_ seriously unlike some other cyberpunk content)]
