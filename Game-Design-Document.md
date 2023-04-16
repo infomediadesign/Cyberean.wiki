@@ -6,6 +6,8 @@
 
 # I Core Concept
 
+At its core, **_Cyberean_** is a singlescreen cyberpunk _Boulder Dash_-like game, playing around the concept of multiple - and manipulatable - "gravity" directions as well as a slightly expanded enemy pool working together to create medium-sized fun puzzles in a unique and artistically appealing environment.
+
 # II Setting & Story
 
 ## II.1 How it came to be
