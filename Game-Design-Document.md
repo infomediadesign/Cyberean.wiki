@@ -49,11 +49,9 @@ These physics rules are expanded on, by two boulders (or more) stacked on top of
 > It's important to remember at this point, that enemies - broken down - are nothing more than obstacles following their own "physics" aka a certain behavioural pattern.
 Boulders / [CORRUPTED DATA] are enemies in a sense.
 
-
-
 ### IV.1.2 Obstacles
 
-## IV.2 Additional and altered mechanics
+## IV.2 Unique / new mechanics
 
 # V User Interface
 
