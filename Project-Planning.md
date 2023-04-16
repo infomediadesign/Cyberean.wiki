@@ -14,7 +14,7 @@ _also known as 'the big moles'_:
 **Lukas Schweinfurt**
 > Programming & Music
 
-**Viktor Niederstein Alvarez**
+**Victor Niederstein Alvarez**
 > Artist
 
 # Project Scope
