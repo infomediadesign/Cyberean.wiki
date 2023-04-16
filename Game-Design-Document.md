@@ -12,7 +12,18 @@
 
 ## II.2 Setting
 
+The game is set in a possible cyberpunk (and therefore very much at least proto-dystopian) Siberian autocratic state (*cough* 2078 *cough*), which currently is clamping down on alternate and non-system-conformative life styles.
+The gameplay itself will take place entirely inside this state's rundown and partially corrupted cyberspace.
+
 ## II.3 Story
+
+You take on the role of a member of the - albeit now defunct - band _Cyberean_, which hasn't made itself many friends among the corrupt techno-autocratic regime. One day your music gets apparently wiped from existence and your band members seem to have mysteriously disappeared as well. You decide that you can't let the bad guys win and delete years of your creative expression from history's face - and you also owe it to your fans, don't you?
+
+You use your slavic hacker skills to dive into the dangerous place that is the Siberian cyberspace where you hope to find traces of both your music and your lost band mates.
+
+***
+
+Each level, you recover the signature song of one of your former partners in crime alongside a lead to their whereabouts; each time, you have to dive deeper, each time, the government and the associated big corps invest more to stop your endeavours.
 
 # III Visual Style
 
@@ -39,7 +50,7 @@ As per our given objective, the core mechanics and thus partially the gameloop a
 **_Cyberean_** is entirely tile-based. The player controls an avatar which occupies one tile itself and moves said avatar freely - well, limited to horizontal and vertical - through a space that is made up entirely out of one-tile-spaces/objects as well.
 Fundamentally, the level space consists of 3 different subsets of tiles: **1)**'clear' space which does not impair the movement of both player and enemies/objects; **2)** 'filled' space which does impair the movement **but** which can be _cleared_ by the avatar - usually simply by moving onto it; **3)** 'blocked' space which impairs movement and is not clearable by the player (without the usage of special tools at least).
 
-The goal of the game(s) lies in moving through a given space, collecting a given number of items that are located in increasingly more difficult to reach positions throughout the level.
+The goal of the game(s) lies in moving through a given space, collecting a given number of items - in **_Cyberean_** consisting of/represented by instruments and data traces - that are located in increasingly more difficult to reach positions throughout the level.
 
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
@@ -52,9 +63,34 @@ These physics rules are expanded on, by two boulders (or more) stacked on top of
 > It's important to remember at this point, that enemies - broken down - are nothing more than obstacles following their own "physics" aka a certain behavioural pattern.
 Boulders / [CORRUPTED DATA] are enemies in a sense.
 
+**_Cyberean_** further features a small variety of additional obstacles/enemies:
 
+#### Firewall
+
+Firewalls (1xn) occupy a line of tiles of a certain length and move consistently back and forth, killing the avatar should it get hit by it. [Maybe firewalls of differing lengths also differ in terms of speed.]
+
+#### Cryptomining Bomb
+
+The Cryptomining Bomb (1x1) acts similar to [CORRUPTED DATA] - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' on a 'blocked' tile it will detonate a 3x3 space around it, removing all tile types (incl. obstacles) and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
+
+#### Malware
+
+Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase after the avatar for a certain amount of [TIME/TILES] until it disintegrates into its 3 1-tile versions of itself, which spreads rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact will kill the avatar.
+
+#### Rogue Antivirus
+
+The Rogue Antivirus (1x1) patrols the level along the borders of clear space it has access to, killing the avatar should it get caught.
+
+#### Corp Antivirus
+
+The Corp Antivirus (1x1) will - after a short delay - lock onto the avatar and try to reach it. It has access to the same tiles as it (aka it can 'clear' tiles on its own, but at much reduced speed) - it will mark a tile it's working on and not unlock from the target tile until it's cleared - but will do so withouth second thoughts, potentially killing itself on contact with mines or Malware. It's not affected in any way by firewalls and rogue antivirus programs. [Boss (multiple of them???)].
 
 ## IV.2 Unique / new mechanics
+
+Each level has a unique and sometimes changing "gravity system" - changing data streams. For example, level _X_ might feature an upward stream in the right lower corner, while the rest of the level 'flows' towards the left side of the screen, while level _Z_ might feature a generally downwards data flow direction with a middle section switching between left- and right.
+[MAYBE] the avatar can also move on certain tiles to switch the direction of a linked data stream manually.
+
+> The flow direction of each data stream will be signalled by - more or less subtle - back/foreground movement on the corresponding tiles. 
 
 # V User Interface
 
