@@ -47,10 +47,11 @@ Each level, you recover the signature song of one of your former partners in cri
 
 As per our given objective, the core mechanics and thus partially the gameloop are 'heavily inspired' by the classic title _Boulder Dash_ (1984) by Peter Liepa and Chris Gray. However, **_Cyberean_** doesn't differ only in matters of aesthetics, though; it instead modifies and builds upon the original's core mechanics and adds some of its own.
 
-### IV.1.1 The scope of things
+### IV.1.1 The scope and pace of things
 
 **_Cyberean_** is a single, fixed screen game, working around a target resolution of 1280x960p (40x30 32x32p tiles).
 > Substracting a frame (32p width) and an additional GUI bar (64p[???] width) at the bottom of the game screen this leaves room for levels of 38x27 tiles.
+It's further designed around an interval system [of 8 refreshes/s???], limiting the avatar's speed to 4 tiles per second, with enemy movement balanced accordingly.
 
 ### IV.1.2 _Boulder Dash_ core gameplay
 
@@ -84,7 +85,7 @@ Firewalls (1xn) occupy a line of tiles of a certain length and move consistently
 #### Cryptomining Bomb
 
 The Cryptomining Bomb (1x1) acts similar to [CORRUPTED DATA] - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' on a 'blocked' tile it will detonate a 3x3 space around it, removing all tile types (incl. obstacles) and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
-Once a bomb detonates, a new one will spawn in its initial location after a short amount of time; this is (also) to ensure that the player will always be able to solve puzzles that involve the usage of a bomb.
+[On some levels there are bomb dispensers that will respawn their linked bomb once the initial one detonates.]
 
 #### Malware
 
@@ -115,6 +116,17 @@ While central gameplay info shall be relayed within the game space itself, the p
 ## V.2 Audio
 
 ### V.2.1 Cues & Feedback
+
+The audioscape is to be kept relatively minimal as to not a) distract the player and b) take away from the music.
+
+The player/avatar himself will only cause three distinct sounds:
+1. a basic tap sound when traversing already cleared tiles.
+2. a [???] sound when clearing and subsequently moving onto hitherto filled tiles.
+3. a bumping sound when trying (and failing) to move onto blocked tiles.
+
+Enemies will be silent unless they _take action_ by a) activating (Malware, Corp Antivirus) or b) triggering their despawn effects (Cryptobombs detonation, Malware dispersion, Corp Antivirus deactivation).
+
+Collecting objectives [and activating switches] also comes with a distinct sound.
 
 ### V.2.2 The Music
 
