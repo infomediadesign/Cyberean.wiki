@@ -47,18 +47,24 @@ Each level, you recover the signature song of one of your former partners in cri
 
 As per our given objective, the core mechanics and thus partially the gameloop are 'heavily inspired' by the classic title _Boulder Dash_ (1984) by Peter Liepa and Chris Gray. However, **_Cyberean_** doesn't differ only in matters of aesthetics, though; it instead modifies and builds upon the original's core mechanics and adds some of its own.
 
-### IV.1.1 _Boulder Dash_ core gameplay
+### IV.1.1 The scope of things
+
+**_Cyberean_** is a single, fixed screen game, working around a target resolution of 1280x960p (40x30 32x32p tiles).
+> Substracting a frame (32p width) and an additional GUI bar (64p[???] width) at the bottom of the game screen this leaves room for levels of 38x27 tiles.
+
+### IV.1.2 _Boulder Dash_ core gameplay
 
 > In the following, the mechanics and principles that are more or less taken directly from - or can be found almost identically in - the original, are listed.
 
-**_Cyberean_** is entirely tile-based. The player controls an avatar which occupies one tile itself and moves said avatar freely - well, limited to horizontal and vertical - through a space that is made up entirely out of one-tile-spaces/objects as well.
+**_Cyberean_** is entirely tile-based, meaning that every action - movement, collision, damaging effects etc. - on screen is tied to specific _tiles_ (32x32p), never individual pixels.
+The player controls an avatar which occupies one tile itself and moves said avatar freely - well, limited to horizontal and vertical - through a space that is made up entirely out of one-tile-spaces/objects as well.
 Fundamentally, the level space consists of 3 different subsets of tiles: **1)**'clear' space which does not impair the movement of both player and enemies/objects; **2)** 'filled' space which does impair the movement **but** which can be _cleared_ by the avatar - usually simply by moving onto it; **3)** 'blocked' space which impairs movement and is not clearable by the player (without the usage of special tools at least).
 
 The goal of the game(s) lies in moving through a given space, collecting a given number of items - in **_Cyberean_** consisting of/represented by instruments and data traces - that are located in increasingly more difficult to reach positions throughout the level.
 
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
-### IV.1.2 Obstacles
+### IV.1.3 Obstacles
 
 #### [CORRUPTED DATA] / the 'Boulders'
 
@@ -103,6 +109,8 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 # V User Interface
 
 ## V.1 Graphical
+
+While central gameplay info shall be relayed within the game space itself, the player will be provided with additional basic info through an info bar at the bottom of the screen, featuring - from left to right - an objective counter (x/y), a stage counter [- also featuring a small warning symbol, should a corp antivirus be active -] and a lives/remaininf tries counter (z).
 
 ## V.2 Audio
 
