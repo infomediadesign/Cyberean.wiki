@@ -78,6 +78,7 @@ Firewalls (1xn) occupy a line of tiles of a certain length and move consistently
 #### Cryptomining Bomb
 
 The Cryptomining Bomb (1x1) acts similar to [CORRUPTED DATA] - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' on a 'blocked' tile it will detonate a 3x3 space around it, removing all tile types (incl. obstacles) and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
+Once a bomb detonates, a new one will spawn in its initial location after a short amount of time; this is (also) to ensure that the player will always be able to solve puzzles that involve the usage of a bomb.
 
 #### Malware
 
@@ -90,6 +91,7 @@ The Rogue Antivirus (1x1) patrols the level along the borders of clear space it 
 #### Corp Antivirus
 
 The Corp Antivirus (1x1) will - after a short delay - lock onto the avatar and try to reach it. It has access to the same tiles as it (aka it can 'clear' tiles on its own, but at much reduced speed) - it will mark a tile it's working on and not unlock from the target tile until it's cleared - but will do so withouth second thoughts, potentially killing itself on contact with mines or Malware. It's not affected in any way by firewalls and rogue antivirus programs. [Boss (multiple of them???)].
+Should a Corp Antivirus die to environmental hazards it will respawn at its initial location after a short amount of time.
 
 ## IV.2 Unique / new mechanics
 
