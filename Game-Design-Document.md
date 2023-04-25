@@ -51,6 +51,7 @@ As per our given objective, the core mechanics and thus partially the gameloop a
 
 **_Cyberean_** is a single, fixed screen game, working around a target resolution of 1280x960p (40x30 32x32p tiles).
 > Substracting a frame (32p width) and an additional GUI bar (64p[???] width) at the bottom of the game screen this leaves room for levels of 38x27 tiles.
+
 It's further designed around an interval system [of 8 refreshes/s???], limiting the avatar's speed to 4 tiles per second, with enemy movement balanced accordingly.
 
 ### IV.1.2 _Boulder Dash_ core gameplay
