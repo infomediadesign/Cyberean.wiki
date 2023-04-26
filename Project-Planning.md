@@ -69,6 +69,8 @@ Aseprite will be used to create all pixel art content for the game - including t
 
 ### Audio / Music
 
+Jummbox will be used for the composition of music.
+
 ## Conceptual
 
 Conceptualising will be mostly done via text editor and the GitHub wiki.
