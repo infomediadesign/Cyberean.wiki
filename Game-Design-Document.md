@@ -131,6 +131,9 @@ Collecting objectives [and activating switches] also comes with a distinct sound
 
 ### V.2.2 The Music
 
+[cyberean_concept_theme.webm](https://user-images.githubusercontent.com/126559776/235046784-0d098eae-8556-400b-aa6f-b75a38c4d723.webm)
+
+
 # VI Technicalities
 
 ## VI.1 Specs
