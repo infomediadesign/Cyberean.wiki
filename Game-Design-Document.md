@@ -131,6 +131,29 @@ Collecting objectives [and activating switches] also comes with a distinct sound
 
 ### V.2.2 The Music
 
+The Music will be composed in the DAW "Jummbox". The DAW has an inbuilt Chiptune and Synthesizer mixer which allows us to catch the dystopian/cyberpunk style. The Music will be made mainly around the minor scale and will have the characteristics of beeing futuristic, electronic, Retro-Futurism and catchy.
+
+#### Main Menu/Theme Song
+
+https://tinyurl.com/2p5x6c5t
+
+#### First Level
+
+https://tinyurl.com/28b7jl6a
+
+#### Second Level
+
+https://tinyurl.com/2gth7l9f
+
+#### Third Level
+(konzept)
+https://tinyurl.com/2nnk9fny
+
+#### Fifth Level
+
+#### Song for story sections / dialogue screens
+
+
 # VI Technicalities
 
 ## VI.1 Specs
