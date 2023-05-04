@@ -85,7 +85,7 @@ Firewalls (1xn) occupy a line of tiles of a certain length and move consistently
 
 #### Cryptomining Bomb
 
-The Cryptomining Bomb (1x1) acts similar to [CORRUPTED DATA] - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' on a 'blocked' tile it will detonate a 3x3 space around it, removing all tile types (incl. obstacles) and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
+The Cryptomining Bomb (1x1) acts similar to [CORRUPTED DATA] - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' more than 1 tile onto an occupied (blocked/filled/occupied by avatar) tile it will detonate a 3x3 space around it, removing all tile types (incl. obstacles) and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
 [On some levels there are bomb dispensers that will respawn their linked bomb once the initial one detonates.]
 
 #### Malware
