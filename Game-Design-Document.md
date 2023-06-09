@@ -25,7 +25,7 @@ You use your slavic hacker skills to dive into the dangerous place that is the S
 
 ***
 
-Each level, you recover the signature song of one of your former partners in crime alongside a lead to their whereabouts; each time, you have to dive deeper, each time, the government and the associated big corps invest more to stop your endeavours.
+Each level you recover the signature song of one of your former partners in crime alongside a lead to their whereabouts; each time you have to dive deeper, each time the government and the associated big corps invest more to stop your endeavours.
 
 # III Visual Style
 
@@ -50,9 +50,9 @@ As per our given objective, the core mechanics and thus partially the gameloop a
 ### IV.1.1 The scope and pace of things
 
 **_Cyberean_** is a single, fixed screen game, working around a target resolution of 1280x960p (40x30 32x32p tiles).
-> Substracting a frame (32p width) and an additional GUI bar (64p[???] width) at the bottom of the game screen this leaves room for levels of 38x27 tiles.
+> Substracting a frame (32p width) and an additional GUI bar (64p width) at the bottom of the game screen this leaves room for levels of 38x27 tiles.
 
-It's further designed around an interval system [of 8 refreshes/s???], limiting the avatar's speed to 4 tiles per second, with enemy movement balanced accordingly.
+It's further designed around an interval system [of 8 refreshes/s?], limiting the avatar's speed to 2 tiles per second, with enemy movement balanced accordingly.
 
 ### IV.1.2 _Boulder Dash_ core gameplay
 
@@ -62,43 +62,49 @@ It's further designed around an interval system [of 8 refreshes/s???], limiting 
 The player controls an avatar which occupies one tile itself and moves said avatar freely - well, limited to horizontal and vertical - through a space that is made up entirely out of one-tile-spaces/objects as well.
 Fundamentally, the level space consists of 3 different subsets of tiles: **1)**'clear' space which does not impair the movement of both player and enemies/objects; **2)** 'filled' space which does impair the movement **but** which can be _cleared_ by the avatar - usually simply by moving onto it; **3)** 'blocked' space which impairs movement and is not clearable by the player (without the usage of special tools at least).
 
-The goal of the game(s) lies in moving through a given space, collecting a given number of items - in **_Cyberean_** consisting of/represented by instruments and data traces - that are located in increasingly more difficult to reach positions throughout the level.
+The goal of the game(s) lies in moving through a given space, collecting a given number of items - in **_Cyberean_** consisting of/represented by golden notes - that are located in increasingly more difficult to reach positions throughout the level.
 
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
 ### IV.1.3 Obstacles
 
-#### [CORRUPTED DATA] / the 'Boulders'
+#### Data-chan (the 'boulders')
 
 Obstacles primarily come in the form of objects which are impassable, but movable by the level's "physics", in _Boulder Dash_ terms meaning that they will "fall" towards the bottom of the screen if there's a path of 'clear' space available (the tile occupied by the avatar does NOT count as clear); in **_Cyberean_** terms meaning they'll follow the data stream in whichever direction that may lead (more on that in IV.2).
 These physics rules are expanded on, by two boulders (or more) stacked on top of each other not being stable, causing the upper ones to "slide" down to the sides. Should the falling boulders hit the avatar it will cost the player a life.
-**_Cyberean_** primarily only removes the avatar's option to move the objects that Rockford has in _Boulder Dash_, as it turns them into [CORRUPTED DATA] that will harm the avatar if it touches them.
+**_Cyberean_** primarily only removes the avatar's option to move the objects that Rockford has in _Boulder Dash_, attempting to move into a tile occupied by Data-chan, it will behave the same as if the tile was 'blocked'.
 
 > It's important to remember at this point, that enemies - broken down - are nothing more than obstacles following their own "physics" aka a certain behavioural pattern.
-Boulders / [CORRUPTED DATA] are enemies in a sense.
+Data-chans are enemies in a sense.
+
+##### Data-streams [CONCEPT!]
+
+Level 3 & 4 feature data streams, where Data-chan clusters will respawn at the edges of the level and therefor pass continuously - meaning 'in continuous intervals - through the level along pre-cleared paths.
 
 **_Cyberean_** further features a small variety of additional obstacles/enemies:
 
 #### Firewall
 
-Firewalls (1xn) occupy a line of tiles of a certain length and move consistently back and forth, killing the avatar should it get hit by it. [Maybe firewalls of differing lengths also differ in terms of speed.]
+Firewalls (1xn; 0<n<6) occupy a line of tiles of a certain length and move consistently back and forth, killing the avatar should it get hit by it. Firewalls of different size feature different speeds; longer firewalls will move slower, shorter ones faster, the median firewall (with a length of 3) moving the same speed as the player avatar.
+
+Firewalls aren't affected by the usual movement constraints; e.g. they can move across 'blocked'/wall tiles without any problem and can theoretically operate out of (level) bounds.
 
 #### Cryptomining Bomb
 
-The Cryptomining Bomb (1x1) acts similar to [CORRUPTED DATA] - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' more than 1 tile onto an occupied (blocked/filled/occupied by avatar) tile it will detonate a 3x3 space around it, destroying everything except 'blocked' tiles - including enemies - and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
+The Cryptomining Bomb (1x1) acts similar to Data-chans - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' MORE than 1 tile onto an occupied (blocked/filled/occupied by avatar) tile it will detonate, potentially affecting a 3x3 space around it - limited by 'blocked'/wall tiles, destroying everything - including enemies - except 'blocked'/wall tiles and firewalls. and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
 [On some levels there are bomb dispensers that will respawn their linked bomb once the initial one detonates.]
 
 #### Malware
 
-Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase after the avatar for a certain amount of [TIME/TILES] until it disintegrates into its 3 1-tile versions of itself, which spreads rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact will kill the avatar.
+Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase after the avatar for a certain amount of tiles until it disintegrates into its 3 1-tile versions of itself, which spreads rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact will kill the avatar.
 
 #### Rogue Antivirus
 
 The Rogue Antivirus (1x1) patrols the level along the borders of clear space it has access to, killing the avatar should it get caught.
 
-#### Corp Antivirus
+#### Corp Antivirus [ON HOLD!]
 
-The Corp Antivirus (1x1) will - after a short delay - lock onto the avatar and try to reach it. It has access to the same tiles as it (aka it can 'clear' tiles on its own, but at much reduced speed) - it will mark a tile it's working on and not unlock from the target tile until it's cleared - but will do so withouth second thoughts, potentially killing itself on contact with mines or Malware. It's not affected in any way by firewalls and rogue antivirus programs. [Boss (multiple of them???)].
+The Corp Antivirus (1x1) will - after a short delay - lock onto the avatar and try to reach it. It has access to the same tiles as it (aka it can 'clear' tiles on its own, but at much reduced speed) - it will mark a tile it's working on and not unlock from the target tile until it's cleared - but will do so withouth second thoughts, potentially killing itself on contact with mines or Malware. It's not affected in any way by firewalls and rogue antivirus programs.
 Should a Corp Antivirus die to environmental hazards it will respawn at its initial location after a short amount of time.
 
 ## IV.2 Unique / new mechanics
