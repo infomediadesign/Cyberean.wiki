@@ -189,6 +189,8 @@ The pause menu - accessible by pressing esc during story or gameplay sequences i
 
 ### Game Over
 
+The game over screen consists of [a simple black screen?] with the corp logo and a 'GAME OVER' message, both in red and - after a short delay - appearing buttons 'Quit' and 'Return to Main Menu'.
+
 # VII Controls
 
 _Cyberean_ is played entirely via keyboard - more precisely _esc_, _W A S D_ and _space_ interchangably with _enter_.
