@@ -130,6 +130,10 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 ### Title Screen [?]
 
+[DEPENDING ON ARTISTS!] When started, the game will initially display a photogenic title screen, only displaying the game logo and a small 'press space to continue' message on top of a aesthetically pleasing background.
+
+Following the instruction, the player will enter the main menu screen.
+
 ### Main Menu
 
 ### Options
