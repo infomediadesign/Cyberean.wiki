@@ -66,6 +66,8 @@ The goal of the game(s) lies in moving through a given space, collecting a given
 
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
+Should the player succumb to one of the more dangerous obstacles, he will loose 1 out of 3 lives; resetting him to the spawn of the level he's currently in. Should he run out of lives, he'll be presented with a game over screen, through which he'll be able to either return to the main menu or quit the game.
+
 ### IV.1.3 Obstacles
 
 #### Data-chan (the 'boulders')
