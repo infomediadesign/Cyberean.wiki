@@ -118,7 +118,7 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 ## V.1 Graphical
 
-While central gameplay info shall be relayed within the game space itself, the player will be provided with additional basic info through an info bar at the bottom of the screen, featuring - from left to right - an objective counter (x/y), a stage counter [- also featuring a small warning symbol, should a corp antivirus be active -] and a lives/remaininf tries counter (z).
+While central gameplay info shall be relayed within the game space itself, the player will be provided with additional basic info through an info bar at the bottom of the screen, featuring - from left to right - an objective counter (x/y), a stage counter  and a lives/remaining tries counter (z), made up of both a numerical counter and a classic hearts collection.
 
 ## V.2 Audio
 
@@ -129,7 +129,7 @@ The audioscape is to be kept relatively minimal as to not a) distract the player
 The player/avatar himself will only cause three distinct sounds:
 1. a basic tap sound when traversing already cleared tiles.
 2. a [???] sound when clearing and subsequently moving onto hitherto filled tiles.
-3. a bumping sound when trying (and failing) to move onto blocked tiles.
+3. a bumping sound when trying (and failing) to move onto blocked tiles (/or Data-chans).
 
 Enemies will be silent unless they _take action_ by a) activating (Malware, Corp Antivirus) or b) triggering their despawn effects (Cryptobombs detonation, Malware dispersion, Corp Antivirus deactivation).
 
@@ -155,7 +155,7 @@ https://tinyurl.com/2gth7l9f
 (konzept)
 https://tinyurl.com/2nnk9fny
 
-#### Fifth Level
+#### Fourth Level
 
 #### Song for story sections / dialogue screens
 
