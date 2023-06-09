@@ -19,7 +19,7 @@ The gameplay itself will take place entirely inside this state's rundown and par
 
 ## II.3 Story
 
-You take on the role of a member of the - albeit now defunct - band _Cyberean_, which hasn't made itself many friends among the corrupt techno-autocratic regime. One day your music gets apparently wiped from existence and your band members seem to have mysteriously disappeared as well (-> cencorship (for Ashraf)). You decide that you can't let the bad guys win and delete years of your creative expression from history's face - and you also owe it to your fans, don't you?
+You take on the role of a member of the - albeit now defunct - band _Cyberean_, which hasn't made itself many friends among the corrupt techno-autocratic regime. One day your music gets apparently wiped from existence and your band members seem to have mysteriously disappeared as well (-> censorship (for Ashraf)). You decide that you can't let the bad guys win and delete years of your creative expression from history's face - and you also owe it to your fans, don't you?
 
 You use your slavic hacker skills to dive into the dangerous place that is the Siberian cyberspace where you hope to find traces of both your music and your lost band mates.
 
