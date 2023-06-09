@@ -114,6 +114,30 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 > The flow direction of each data stream will be signalled by - more or less subtle - back/foreground movement on the corresponding tiles. 
 
+# V Game Progression
+
+## Level I
+
+## Level II
+
+## Level III
+
+## Level IV
+
+# VI Global States
+
+### Title Screen [?]
+
+### Main Menu
+
+### Options
+
+### Level Selection
+
+### Music Library
+
+### Pause Menu / Interface
+
 # VII User Interface
 
 ## VII.1 Graphical
