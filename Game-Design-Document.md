@@ -71,7 +71,7 @@ Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of 
 #### Data-chan (the 'boulders')
 
 Obstacles primarily come in the form of objects which are impassable, but movable by the level's "physics", in _Boulder Dash_ terms meaning that they will "fall" towards the bottom of the screen if there's a path of 'clear' space available (the tile occupied by the avatar does NOT count as clear); in **_Cyberean_** terms meaning they'll follow the data stream in whichever direction that may lead (more on that in IV.2).
-These physics rules are expanded on, by two boulders (or more) stacked on top of each other not being stable, causing the upper ones to "slide" down to the sides. Should the falling boulders hit the avatar it will cost the player a life.
+These physics rules are expanded on, by two (or more) boulders stacked on top of each other not being stable, causing the upper ones to "slide" down to the sides. Should the falling boulders hit the avatar it will cost the player a life.
 **_Cyberean_** primarily only removes the avatar's option to move the objects that Rockford has in _Boulder Dash_, attempting to move into a tile occupied by Data-chan, it will behave the same as if the tile was 'blocked'.
 
 > It's important to remember at this point, that enemies - broken down - are nothing more than obstacles following their own "physics" aka a certain behavioural pattern.
