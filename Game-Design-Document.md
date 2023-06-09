@@ -150,6 +150,8 @@ An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as
 
 Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
+Level IV features a lot of gravity switches and areas reliant on proper handling of them; the first stage to feature _kinda_ 'mean-spirited' traps by intentionally clustering a lot of elements together.
+
 # VI Global States
 
 ### Title Screen [?]
