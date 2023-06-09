@@ -140,6 +140,8 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 ### Pause Menu / Interface
 
+### Game Over
+
 # VII User Interface
 
 ## VII.1 Graphical
