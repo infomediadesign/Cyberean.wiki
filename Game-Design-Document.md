@@ -122,13 +122,33 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 # V Game Progression
 
+_Cyberean_ aims to introduce its mechanics through direct experience rather than special tutorials or something similar.
+Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
+The basic rules always stay the same - player movement, enemy behaviour etc.; aimed for complexity must be achieved through level design alone.
+
 ### Level I
+
+The first level introduces Data-chan / the boulders as well as relatively static enemies in form of the rogue antivirus and the firewall, both of which are relatively easy to avoid, and exclusively features puzzling/maneuvering sequences contained to/in specific small areas of the map (and therefor not, potentially, negatively impacting others).
+
+Puzzle solving through and - generally - usage of the 'gravity switch' mechanic is rather limited; the player must only understand it and practice it once or twice so he gets to understand the mechanic.
 
 ### Level II
 
+Level II requires the player to think much further ahead than in the first level and uses more gravity switches, which are used in tandem with the newly introduced enemy - the cryptobomb - to create the level's puzzles.
+
+The player must learn how the bombs work, that they can be used to his advantage and how to predict data-flow linked behaviour to a bigger extent than in the previous level.
+
 ### Level III
 
+Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep him safe while still being able to learn the simple aggression behaviour.
+
+After this area, the player is confronted by multiple puzzles, requiring knowledge acquired by playing through the previous game segments, albeit in a relatively clearly communicated and laid out manner.
+
+An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as well which adds more dynamic to the screen that must be worked around by the player.
+
 ### Level IV
+
+Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
 # VI Global States
 
