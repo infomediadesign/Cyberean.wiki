@@ -116,13 +116,13 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 # V Game Progression
 
-## Level I
+### Level I
 
-## Level II
+### Level II
 
-## Level III
+### Level III
 
-## Level IV
+### Level IV
 
 # VI Global States
 
