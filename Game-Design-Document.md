@@ -14,7 +14,7 @@ At its core, **_Cyberean_** is a singlescreen cyberpunk _Boulder Dash_-like game
 
 ## II.2 Setting
 
-The game is set in a possible cyberpunk (and therefore very much at least proto-dystopian) Siberian autocratic state (*cough* 2078 *cough*), which currently is clamping down on alternate and non-system-conformative life styles.
+The game is set in a post-realistic cyberpunk (and therefore very much at least proto-dystopian) Siberian autocratic state (*cough* 2078 *cough*), which currently is clamping down on alternate and non-system-conformative life styles.
 The gameplay itself will take place entirely inside this state's rundown and partially corrupted cyberspace.
 
 ## II.3 Story
