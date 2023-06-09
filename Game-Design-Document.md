@@ -165,7 +165,7 @@ The options menu consists of:
 ### Level Selection
 
 The level selection menu will consist of 4 boxes where each _cleared_ level will find a place, represented by a small picture.
-The player can select one of the boxes using WASD and - by pressing space/enter - select a level to play, which he'll get thrown into directly, bypassing any story sequence up until that point.
+The player can select one of the boxes using WASD and - by pressing space/enter - select a level to play, which they'll get thrown into directly, bypassing any story sequence up until that point.
 
 Additionally, the player may choose to return to the main menu.
 
