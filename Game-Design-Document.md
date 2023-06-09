@@ -114,15 +114,15 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 > The flow direction of each data stream will be signalled by - more or less subtle - back/foreground movement on the corresponding tiles. 
 
-# V User Interface
+# VII User Interface
 
-## V.1 Graphical
+## VII.1 Graphical
 
 While central gameplay info shall be relayed within the game space itself, the player will be provided with additional basic info through an info bar at the bottom of the screen, featuring - from left to right - an objective counter (x/y), a stage counter  and a lives/remaining tries counter (z), made up of both a numerical counter and a classic hearts collection.
 
-## V.2 Audio
+## VII.2 Audio
 
-### V.2.1 Cues & Feedback
+### VII.2.1 Cues & Feedback
 
 The audioscape is to be kept relatively minimal as to not a) distract the player and b) take away from the music.
 
@@ -135,7 +135,7 @@ Enemies will be silent unless they _take action_ by a) activating (Malware, Corp
 
 Collecting objectives [and activating switches] also comes with a distinct sound.
 
-### V.2.2 The Music
+### VII.2.2 The Music
 
 The music will be composed in the DAW "Jummbox". The DAW has a built-in Chiptune and Synthesizer mixer which allows us to capture the dystopian/cyberpunk style. The music will be mainly based around the minor scale and will have characteristics of being futuristic, electronic, and catchy.
 
@@ -160,18 +160,18 @@ https://tinyurl.com/2nnk9fny
 #### Song for story sections / dialogue screens
 
 
-# VI Technicalities
+# VIII Technicalities
 
-## VI.1 Specs
+## VIII.1 Specs
 
-## VI.2 Target Systems
+## VIII.2 Target Systems
 
-# VII Market Prospects
+# IX Market Prospects
 
-## VII.1 Target Audience
+## IX.1 Target Audience
 
 The game doesn't necessarily 'target' a specific audience group, but it's supposed to create special interest among indie game and pixel art fans in general, possibly increased for those with a faible for cyberpunk, original MIDI music, retro enthusiasts and/or puzzlers.
 
-## VII.2 Selling Points
+## IX.2 Selling Points
 
 [UNIQUE SETTING with appropriate ART & MUSIC] [SHORT BUT ENGAGING STORY (that doesn't take itself _too_ seriously unlike some other cyberpunk content)]
