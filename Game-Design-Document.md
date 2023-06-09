@@ -148,17 +148,44 @@ Features top-to-bottom menu points (again under the game logo, placed on top of 
 
 -> Quit
 
-'Play' will send the player into the main game, starting with the intro story sequence.
+'Play' will send the player into the main game, beginning with the intro story sequence.
 'Music Library', 'Level Selection' and 'Options' will send the user to the respective sub-menus (s. further down).
 'Quit' closes the game.
 
 ### Options
 
+The options menu consists of:
+
+-> Two adjustable volume bars; one for SFX and one for the in-game music.
+
+-> An appropriate picture explaining the control scheme for those who are too lazy to try.
+
+-> A 'return to main menu'/'return to game' option, depending on through which the player entered.
+
 ### Level Selection
+
+The level selection menu will consist of 4 boxes where each _cleared_ level will find a place, represented by a small picture.
+The player can select one of the boxes using WASD and - by pressing space/enter - select a level to play, which he'll get thrown into directly, bypassing any story sequence up until that point.
+
+Additionally, the player may choose to return to the main menu.
 
 ### Music Library
 
+The music library menu will - similar to the level selection - consist of [???] boxes, each containing the music track for the menus [?] and later on the cleared levels.
+
+Likewise, it also features a button enabling return to the main menu.
+
 ### Pause Menu / Interface
+
+The pause menu - accessible by pressing esc during story or gameplay sequences in the main game - consists of a desaturising overlay and a simplistic top-to-bottom list menu (centered on the screen), featuring:
+
+-> Continue (continues the game).
+
+-> Options (leads to the options menu).
+
+-> Main Menu (leads to the main menu).
+
+-> Quit Game (which closes the application).
 
 ### Game Over
 
