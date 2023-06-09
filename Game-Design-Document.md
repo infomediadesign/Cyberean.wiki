@@ -130,7 +130,7 @@ The basic rules always stay the same - player movement, enemy behaviour etc.; ai
 
 The first level introduces Data-chan / the boulders as well as relatively static enemies in form of the rogue antivirus and the firewall, both of which are relatively easy to avoid, and exclusively features puzzling/maneuvering sequences contained to/in specific small areas of the map (and therefor not, potentially, negatively impacting others).
 
-Puzzle solving through and - generally - usage of the 'gravity switch' mechanic is rather limited; the player must only understand it and practice it once or twice so he gets to understand the mechanic.
+Puzzle solving through and - generally - usage of the 'gravity switch' mechanic is rather limited; the player must only understand it and practice it once or twice so they get to understand the mechanic.
 
 ### Level II
 
@@ -140,7 +140,7 @@ The player must learn how the bombs work, that they can be used to his advantage
 
 ### Level III
 
-Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep him safe while still being able to learn the simple aggression behaviour.
+Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.
 
 After this area, the player is confronted by multiple puzzles, requiring knowledge acquired by playing through the previous game segments, albeit in a relatively clearly communicated and laid out manner.
 
