@@ -137,10 +137,15 @@ Following the instruction, the player will enter the main menu screen.
 ### Main Menu
 
 Features top-to-bottom menu points (again under the game logo, placed on top of an animated background).
+
 -> Play
+
 -> Music Library
+
 -> Level Selection
+
 -> Options
+
 -> Quit
 
 'Play' will send the player into the main game, starting with the intro story sequence.
