@@ -144,6 +144,16 @@ Each level has a unique and sometimes changing "gravity system" - changing data 
 
 # VII Controls
 
+_Cyberean_ is played entirely via keyboard - more precisely _esc_, _W A S D_ and _space_ interchangably with _enter_.
+
+WASD is used to navigate through both the simple menu spaces and the levels themselves, the four different keys appropriately linked to one of the four movement directions for the avatar (W - up, S - down, A - left, D - right).
+
+> A & D are also used to adjust volume settings in the options menu!
+
+Escape will be usable through gameplay and story sequences in order to pause the game / access the pause menu.
+
+The space bar and enter key are used interchangably to select menu points.
+
 # VIII User Interface
 
 ## VIII.1 Graphical
