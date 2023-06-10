@@ -19,13 +19,56 @@ The gameplay itself will take place entirely inside this state's rundown and par
 
 ## II.3 Story
 
+### II.3.1 In a Nutshell
+
 You take on the role of a member of the - albeit now defunct - band _Cyberean_, which hasn't made itself many friends among the corrupt techno-autocratic regime. One day your music gets apparently wiped from existence and your band members seem to have mysteriously disappeared as well (-> censorship (for Ashraf)). You decide that you can't let the bad guys win and delete years of your creative expression from history's face - and you also owe it to your fans, don't you?
 
 You use your slavic hacker skills to dive into the dangerous place that is the Siberian cyberspace where you hope to find traces of both your music and your lost band mates.
 
-***
-
 Each level you recover the signature song of one of your former partners in crime alongside a lead to their whereabouts; each time you have to dive deeper, each time the government and the associated big corps invest more to stop your endeavours.
+
+### II.3.2 In a Coconut Shell
+
+The game begins as the protagonist Vasily opens up his mails folder to find that his old friend and bandmate Igor has sent him a message, laying out that the - apparently - the government has over night erased their old music from the web and might be targetting the ones who created it in the first place.
+Igor wants to both inform/warn his friend because he knows Vasily always was a little lightheaded and naive and because he thinks they shouldn't accept this fate.
+He leaves Vasily with a hint as to how to track him down via the rundown Siberean cyberspace and Vasily decides to follow it.
+
+After succesfully clearing the first level, Vasily gets to meet Igor near a former music venue they used to perform at and they catch up on things, although many things don't need discussing as both basically know how things are and came to be so bad. They express regret in letting the band split up and Igor admits he at least stayed in touch with the others and has leads as to where to find them.
+
+> Igor always was, is and forever will be - that's pretty much his vibe. Nothing could rock the legendary keytarist and he enjoyed a lot of street cred back in the day. But it should be noted that some of it also stems from saving a multitude of cats, some of which belonged to important underworld figures of Neosibirsk.
+
+> He seems unshakable, but the breakup of the band has hit him hard. While he doesn't struggle to get by on the streets of Neosibirsk he feels like he let a stupid little thing ruin the best thing he had in life.
+
+Clearing level 2 lets Vasily (and Igor) find Anastasja in an underground cybernetics workshop deep in downtown Neosibirsk, who seems happy enough to see her old friends again but not all too affected by the sudden reappearance of her old friends. After a short while, the facade cracks, though, and she let's through she missed them _a lot_ and is relieved to see them safe and sound after what seems to be going on currently regarding their past.
+
+> Anastasja was not only a musical pillar of Cyberean: she also made sure that they never needed to pay a technician as she is able to fix pretty much anything that might need fixing - including the band itself with her big sister aura.
+
+> She, too, saw the band as her new family and is having regrets over not trying harder to keep them together.
+
+Completing the third level leads the group to Alexey, who lives in a tranquil and surprisingly prissy little apartment somewhere on the outskirts of the city. He is much more reluctant to let the bunch back into his life but after a little while agrees to talk with them and eventually confesses that he - while doing alright for now - also misses the good old days and, of course, the coolness of being a rock musician.
+
+Further he admits he actually got contacted by a corp employee who warned him to not meddle in their affairs - like deleting their music from the web - and that he should stick to his new conformist life, in what appears to have been a move somewhere between a subtle threat and a generous offer to let him in peace since he apparantly had adapted best to his new life and had become somewhat of a model citizen in the corps and government's eyes.
+
+> Alexey was always a little too cool for all this. He just joined the band because he got bored at home and stuck with it because they really relied on his guitar solos... 
+Well, that's what he claims at least. In reality he's the most tame of the bunch but you didn't hear that from me.
+
+> He tried as best as he could to paint over his more rebellious side in the years after the band splitup, but deep down he still craves the attention and the prestiguous image of the rockstar he once was - and saw himself as btw - and despises the fact he let it all go to nothing because of something so minuscule.
+
+Making their way through the last level finally enables the friends to meet up with their last missing bandmate, Koshka. He, however, is much less enthusiastic about them teaming up again and makes no secret of his still residing anger; he's the only one who really wanted to change things, undermine the system and make an impact with both their music and his other activities. The others can't help but agree now, looking at how they're directly being targetted.
+
+As the conversation appears to be on more and more friendly terms again, the corp employee who had previously appeared at Alexey's barges in the door and crashes the party (Nestor). He then finally explains the whole mess to them, albeit short (he has other, better things to do you know...).
+
+Someone recently reposted their music in an openly subversive context and the opposition/revolutionary movement, which has gotten more vocal and active lately anyways, basically pocketed the group's old music for their cause, which has prompted the techno-oligarchs to act.
+The group deems this rather ridiculous and Nestor can't help but agree and expresses frustration about how the rot that has seemingly befallen the country does also exist within the ruling system and he once believed in his cause but now he's got to do degrading jobs like this to keep his position and satisfy his increasingly delusional employers.
+After a short discussion with the group, he eventually let's out a surrendering sigh, tells them the damage is done, their music back out their, regardless of their efforts and that he'll let them go - putting in his report that they've become harmless citizens and any actions against them may only fuel the fires of the dissident movement.
+
+> Koshka really didn't have much of a choice when it came to joining Cyberean - he basically got dragged in by Igor who had grown just a little bit attached to the cat boy for whatever reason. But better don't ask the band's inconspicuous trickster character why he really wears the mask when he disappears into some of Neosibirsks more shady districts.
+
+> s. above.
+
+> Nestor isn't even that far up the food chain, but he's the highest-ranking DONUT employee who might show his face when it comes to the whole Cyberean story. To him, it's another - though really annoying - job. In cyberspace nonetheless, which he absolutely despises.
+
+The re-united band leaves together and has a moment together on top of their old studio building, wondering what they're going to do next and if they should conjoin their lives and futures once more.
 
 # III Visual Style
 
