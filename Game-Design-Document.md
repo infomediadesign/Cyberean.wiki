@@ -142,7 +142,7 @@ Level 3 & 4 feature data streams, where Data-chan clusters will respawn at the e
 
 #### Firewall
 
-Firewalls (1xn; 0<n<6) occupy a line of tiles of a certain length and move consistently back and forth, killing the avatar should it get hit by it. Firewalls of different size feature different speeds; longer firewalls will move slower, shorter ones faster, the median firewall (with a length of 3) moving the same speed as the player avatar.
+Firewalls (1xn; 0<n<4) occupy a line of tiles of a certain length and move consistently back and forth, killing the avatar should it get hit by it. Firewalls of different size feature different speeds; longer firewalls will move slower, shorter ones faster, the median firewall (with a length of 3) moving the same speed as the player avatar.
 
 Firewalls aren't affected by the usual movement constraints; e.g. they can move across 'blocked'/wall tiles without any problem and can theoretically operate out of (level) bounds.
 
@@ -151,7 +151,7 @@ Firewalls aren't affected by the usual movement constraints; e.g. they can move 
 The Cryptomining Bomb (1x1) acts similar to Data-chans - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' MORE than 1 tile onto an occupied (blocked/filled/occupied by avatar) tile it will detonate, potentially affecting a 3x3 space around it - limited by 'blocked'/wall tiles, destroying everything - including enemies - except 'blocked'/wall tiles and firewalls. and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
 [On some levels there are bomb dispensers that will respawn their linked bomb once the initial one detonates.]
 
-#### Malware
+#### Malware [ON HOLD!]
 
 Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase after the avatar for a certain amount of tiles until it disintegrates into its 3 1-tile versions of itself, which spreads rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact will kill the avatar.
 
@@ -191,7 +191,7 @@ The player must learn how the bombs work, that they can be used to his advantage
 
 ### Level III
 
-Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.
+[Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.][REPLACE IF MALWARE IS SCRAPPED!!!]
 
 After this area, the player is confronted by multiple puzzles, requiring knowledge acquired by playing through the previous game segments, albeit in a relatively clearly communicated and laid out manner.
 
