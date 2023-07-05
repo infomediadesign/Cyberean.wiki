@@ -221,7 +221,7 @@ Features top-to-bottom menu points (again under the game logo, placed on top of 
 
 -> Level Selection
 
--> Options
+-> Settings
 
 -> Quit
 
@@ -229,7 +229,7 @@ Features top-to-bottom menu points (again under the game logo, placed on top of 
 'Music Library', 'Level Selection' and 'Options' will send the user to the respective sub-menus (s. further down).
 'Quit' closes the game.
 
-### Options
+### Settings
 
 The options menu consists of:
 
@@ -258,7 +258,7 @@ The pause menu - accessible by pressing esc during story or gameplay sequences i
 
 -> Continue (continues the game).
 
--> Options (leads to the options menu).
+-> Settings (leads to the options menu).
 
 -> Main Menu (leads to the main menu).
 
