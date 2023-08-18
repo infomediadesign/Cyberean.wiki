@@ -119,7 +119,7 @@ Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of 
 
 Should the player succumb to one of the more dangerous obstacles, they will loose 1 out of 3 lives; resetting them to the spawn of the level they're currently in.
 
-Clearing a level will reset the number of lives to the initial 3.
+Clearing a level will award 1 life to the player (should they have less than the initial/max 3 of course).
 
 Should he run out of lives, he'll be presented with a game over screen (s. under VI), through which he'll be able to either return to the main menu, retry (the level he failed in/at) or quit the game.
 
