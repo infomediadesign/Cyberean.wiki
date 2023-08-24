@@ -1,3 +1,7 @@
+# Introduction and General Information
+
+## How to understand the grayboxes
+
 # Level 1 - Igor
 
 [INSERT GREYBOX HERE]
