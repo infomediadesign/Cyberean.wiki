@@ -20,8 +20,7 @@ The gameplay itself will take place entirely inside this state's rundown and par
 > ## A little more world building...
 
 > Following a humiliating military defeat in the 2020s, what was left of the Russian confederation soon collapsed into a number of successor republics, one of them centered around Novosibirsk. After a period of further instability and inter-state clashes the newly emerged countries - for the most part - established themselves as respected members of the world commmunity and partook in the cyber-tech revolution of the 2050s. The federated states of siberia even became a centre of these developments and over the years turned Novo- into Neosibirsk, one of the most avantgarde metropolisses of the cyber-age.
-
-> The good times ended, however, with another period of global instability, resulting in the technocartic government turning Siberia more and more into a repressive surveillance state - at least initially to protect itself from in- and outside threats (and it was not alone in that movement).
+The good times ended, however, with another period of global instability, resulting in the technocartic government turning Siberia more and more into a repressive surveillance state - at least initially to protect itself from in- and outside threats (and it was not alone in that movement).
 By 2078, the federation and especially its shiny capital Neosibirsk have turned not only into one's standard corporate cyberpunk dystopia, but also let some of the political and ideological repression of the olden days shine through, as the techno-oligarchs try to isolate Siberia from the - once again - recovering and liberalising world around it as to not let go of their newly acquired far-reaching authority.
 
 ## II.3 Story
