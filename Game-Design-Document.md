@@ -81,15 +81,9 @@ They all deem this a - honestly - ridiculous overreaction and agree in their sen
 
 Koshka only reveals that their music isn't lost at all (on the contrary, the sectors of cyberspace long our of government reach seem to get flooded by it after the recent developments) and they are probably not in any danger as long as they decide to maintain a low public profile for the time being.
 
-Eventually, the group ends up on the platforms of the next metro station and - one after the other - they take their leave, only agreeing to stay in touch and maybe, eventually, coming together again to change things for the better.
-
 > Koshka really didn't have much of a choice when it came to joining Cyberean - he basically got dragged in by Igor who had grown just a little bit attached to the cat boy for whatever reason. But better don't ask the band's inconspicuous trickster character why he really wears the mask when he disappears into some of Neosibirsks more shady districts.
 
-> s. above.
-
-> Nestor isn't even that far up the food chain, but he's the highest-ranking DONUT employee who might show his face when it comes to the whole Cyberean story. To him, it's another - though really annoying - job. In cyberspace nonetheless, which he absolutely despises.
-
-The re-united band leaves together and has a moment together on top of their old studio building, wondering what they're going to do next and if they should conjoin their lives and futures once more.
+Eventually, the group ends up on the platforms of the next metro station and - one after the other - they take their leave, only agreeing to stay in touch and maybe, eventually, coming together again to change things for the better.
 
 # III Visual Style
 
