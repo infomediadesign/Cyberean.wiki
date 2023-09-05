@@ -24,6 +24,8 @@ The gameplay itself will take place entirely inside this state's rundown and par
 >The good times ended, however, with another period of global instability, resulting in the technocartic government turning Siberia more and more into a repressive surveillance state - at least initially to protect itself from in- and outside threats (and it was not alone in that movement).
 By 2078, the federation and especially its shiny capital Neosibirsk have turned not only into one's standard corporate cyberpunk dystopia, but also let some of the political and ideological repression of the olden days shine through, as the techno-oligarchs try to isolate Siberia from the - once again - recovering and liberalising world around it as to not let go of their ever more present far-reaching authority.
 
+>The increasing corruption and (not anymore benign) neglect have also begun to negatively affect the state-controlled cyberspace; once hailed as groundbreaking and one of the best of its kind, the network has - aside from what's needed / for whatever reason directly maintained by the techno-oligarchs - declined massively and is but a shadow of its former self. Some damage was done by outright criminals, some by anti-government hackers, some by sheer stupidity; in the end it turned everything off the main roads into dangerous if not outright hostile territory.
+
 ## II.3 Story
 
 ### II.3.1 In a Nutshell
