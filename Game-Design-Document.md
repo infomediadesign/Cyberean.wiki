@@ -161,26 +161,39 @@ Firewalls aren't affected by the usual movement constraints; e.g. they can move 
 
 #### Cryptomining Bomb
 
-The Cryptomining Bomb (1x1) acts similar to Data-chans - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' MORE than 1 tile onto an occupied (blocked/filled/occupied by avatar) tile it will detonate, potentially affecting a 3x3 space around it - limited by 'blocked'/wall tiles, destroying everything - including enemies - except 'blocked'/wall tiles and firewalls. and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
+The Cryptomining Bomb (1x1) acts similar to Data-chans - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further **_moved/shoved_** on contact. If it 'falls' MORE than 1 tile onto an occupied (blocked/filled/occupied by avatar) tile it will detonate, potentially affecting a 3x3 space around it - limited by 'blocked'/wall tiles, destroying everything - including enemies - except 'blocked'/wall tiles and firewalls. and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
+
+If the bomb falls only 1 tile, it will play a short animation, indicating its volatile nature.
+
+>They are not only obstacles but also an important puzzle tool!
 
 #### Malware
 
-Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase after the avatar for a certain amount of tiles until it disintegrates into its 3 1-tile versions of itself, which spreads rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact will kill the avatar.
+Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase snake-like (meaning: it will 'stay in shape', s. also the classic game **_Snake_**) after the avatar for 1.5s until it dissipates, spreading rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact - with either the Malware or its dissipating particles - will kill the avatar.
+
+>While the Malware in its "solid snake" form will have to follow established movement rules (the same as the avatar's), its dissipating shadow does not and may move diagonally and ignore potential collision, albeit still setting off cryptobombs!
 
 #### Rogue Antivirus
 
-The Rogue Antivirus (1x1) patrols the level along the borders of clear space it has access to, killing the avatar should it get caught.
+The Rogue Antivirus (1x1) patrols the level (counterclockwise) along the borders of any clear space it has access to, killing the avatar should it get caught.
+
+>It does not feature any special interactions with other enemies/obstacles. Malware gets treated as occupied space.
 
 ## IV.2 Unique / new mechanics
 
-Each level has a unique and sometimes changing "gravity system" - changing data streams. For example, level _X_ might feature an upward stream in the right lower corner, while the rest of the level 'flows' towards the left side of the screen, while level _Z_ might feature a generally downwards data flow direction with a middle section switching between left- and right.
-[MAYBE] the avatar can also move on certain tiles to switch the direction of a linked data stream manually.
+Each level has a unique and sometimes changing "gravity system" - changing data streams. These are the basis for most of **_Cyberean_**s puzzling.
 
-> The flow direction of each data stream will be signalled by - more or less subtle - back/foreground movement on the corresponding tiles. 
+For example, level _X_ might feature an upward stream in the right lower corner, while the rest of the level 'flows' towards the left side of the screen, while level _Z_ might feature a generally downwards data flow direction with a middle section being 'switchable' between left- and right.
+
+**Some of these flow direction spaces may get switched - always in the opposite direction - by moving the avatar on special 'switch' tiles.**
+
+**The flow direction of each data stream will be signalled by visible traces - either running vertically or horizontally.**
+
+
 
 # V Game Progression
 
-_Cyberean_ aims to introduce its mechanics through direct experience rather than special tutorials or something similar.
+**_Cyberean_** aims to introduce its mechanics through direct experience rather than special tutorials or something similar.
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
 The basic rules always stay the same - player movement, enemy behaviour etc.; aimed for complexity must be achieved through level design alone.
 
