@@ -118,7 +118,9 @@ It's further designed around basic intervals to keep things simple, although the
 The player controls an avatar which occupies one tile itself and moves said avatar freely - well, limited to horizontal and vertical - through a space that is made up entirely out of one-tile-spaces/objects as well.
 Fundamentally, the level space consists of 3 different subsets of tiles: **1)**'clear' space which does not impair the movement of both player and enemies/objects; **2)** 'filled' space which does impair the movement **but** which can be _cleared_ by the avatar - usually simply by moving onto it; **3)** 'blocked' space which impairs movement and is not clearable by the player (without the usage of special tools at least).
 
-The goal of the game(s) lies in moving through a given space, collecting a given number of items - in **_Cyberean_** consisting of/represented by golden notes - that are located in increasingly more difficult to reach positions throughout the level.
+The goal of the game(s) lies in moving through a given space, collecting a given number of items - in **_Cyberean_** consisting of/represented by shiny floating notes - that are located in increasingly more difficult to reach positions throughout the level; once the player has collected all four of them, the representation of one of the other bandmates will appear on a marked position, creating the final goal for each level, which the player must reach to finally clear it.
+
+> **Every interaction is done via an object (e.g. the avatar) moving onto a different object (e.g. the notes) while following the different objects specific set of rules**.
 
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
