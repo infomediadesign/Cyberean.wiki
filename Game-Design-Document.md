@@ -135,21 +135,27 @@ Should he run out of lives, he'll be presented with a game over screen (s. under
 #### Data-chan (the 'boulders')
 
 Obstacles primarily come in the form of objects which are impassable, but movable by the level's "physics", in _Boulder Dash_ terms meaning that they will "fall" towards the bottom of the screen if there's a path of 'clear' space available (the tile occupied by the avatar does NOT count as clear); in **_Cyberean_** terms meaning they'll follow the data stream in whichever direction that may lead (more on that in IV.2).
-These physics rules are expanded on, by two (or more) boulders stacked on top of each other not being stable, causing the upper ones to "slide down" to the sides. Should the falling boulders hit the avatar it will cost the player a life.
+These physics rules are expanded on, by two (or more) boulders stacked on top of each other not being stable, causing the upper ones to "slide down" to the sides.
+
 **_Cyberean_** primarily only removes the avatar's option to move the objects that Rockford has in _Boulder Dash_, attempting to move into a tile occupied by Data-chan, it will behave the same as if the tile was 'blocked'.
+
+Should a boulder 'fall' on the player - meaning that the **potential** move to the tile occupied by the player would be the second consecutive unobstructed move of a Data-chan, it will crush the avatar, costing the player a life.
+>Should the avatar move directly 'under' a stationary Data-chan, it will NOT fall on the player!
 
 > It's important to remember at this point, that enemies - broken down - are nothing more than obstacles following their own "physics" aka a certain behavioural pattern.
 Data-chans are enemies in a sense.
 
-##### Data-streams [CONCEPT!]
+##### Data-streams
 
-Level 3 & 4 feature data streams, where Data-chan clusters will respawn at the edges of the level and therefor pass continuously - meaning 'in continuous intervals - through the level along pre-cleared paths.
+Level 3 features data streams, where Data-chan clusters will respawn at the edges of the level and therefor pass continuously - meaning 'in continuous intervals' - through the level along pre-cleared paths until the despawn at the other end (for more s. V. or level 3's dedicated level guide).
 
 **_Cyberean_** further features a small variety of additional obstacles/enemies:
 
 #### Firewall
 
-Firewalls (1xn; 0<n<4) occupy a line of tiles of a certain length and move consistently back and forth, killing the avatar should it get hit by it. Firewalls of different size feature different speeds; longer firewalls will move slower, shorter ones faster, the median firewall (with a length of 3) moving the same speed as the player avatar.
+Firewalls (1xn; 1<n<5) occupy a line of tiles of a certain length and move consistently back and forth on pre-defined paths, killing the avatar should it get hit by it. Firewalls of different size feature different speeds; longer firewalls will move slower, shorter ones faster, the median firewall (with a length of 3) moving the same speed as the player avatar.
+
+> [DIFFERENT MOVEMENT SPEEDS HERE]
 
 Firewalls aren't affected by the usual movement constraints; e.g. they can move across 'blocked'/wall tiles without any problem and can theoretically operate out of (level) bounds.
 
@@ -249,6 +255,16 @@ One of the two may be used to enter a level directly; the other will play the le
 Through that, the level select doubles as a music library, allowing the user access to the hand-crafted music without any hindrances and additional SFX.
 
 The player may choose to return to the main menu by pressing ESC.
+
+### Main Game
+
+>Accessed either by hitting 'Start Game' or by selecting a level through the level select menu.
+
+#### Gameplay Sequences
+
+Gameplay Sequences 
+
+#### Story Sequences
 
 ### Pause Menu / Interface
 
