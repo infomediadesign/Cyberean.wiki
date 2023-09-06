@@ -381,11 +381,23 @@ Since Cyberean is a pixel, tile based game, the game art is implemented by creat
 
 #### Title Screen
 
-An animated title screen featuring the aurora-lit skyline of Neosibirsk and the **_Cyberean_**-Logo glitching in.
+An animated title screen featuring the aurora-lit skyline of Neosibirsk and the **_Cyberean_**-Logo glitching in. After a  further short delay a message reading "Press SPACE to continue" appears.
+
+Said input lets the player continue to the main menu.
+
+>Scrapped due to time constraints in the art department and it being only eye candy.
 
 #### Options Menu
 
+An options menu with two audio-sliders - one for music, one for SFX - and options for colour-blind mode and a language selection - toggle between English and German (of course Russian would be neat to have as well).
+
+>Scrapped due to time limitations and the remaining audio sliders being easily implementable in the new main menu.
+
 #### (Dedicated) Music Library
+
+>A menu accessible from the main menu through which the individual music tracks would have been accessible, ideally accompanied by fitting animated images.
+
+>Scrapped due to time limitations, missing art work and the implementation of a 'music library' secondary function to the level selection menu.
 
 ## X.2 Additional Enemies
 
@@ -402,4 +414,14 @@ Should a Corp Antivirus die to environmental hazards it will respawn at its init
 
 #### The DONUT conglomerate
 
+The most influential mega corp of Siberia. Has a menacing red&black triangle as its logo.
+
+Controls - at least attempts to - cyberspace in name of the state.
+
+>Scrapped due to not longer being needed / simplification of story-telling.
+
 #### Nestor, the corp's handyman
+
+Mid-level employee of DONUT, responsible for hunting down/handling the _Cyberean_ members. Agrees that government censorship has reached ridiculous levels and also hates having to meddle in cyberspace affairs. Would have appeared in person during the final story sequence.
+
+>Scrapped due to changes in the story (and to reduce work for the art department).
