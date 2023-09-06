@@ -10,9 +10,7 @@ At its core, **_Cyberean_** is a singlescreen cyberpunk _Boulder Dash_-like game
 
 # II Setting & Story
 
-## II.1 How it came to be
-
-## II.2 Setting
+## II.1 Setting
 
 The game is set in a post-realistic cyberpunk (and therefore very much at least proto-dystopian) Siberian autocratic state 2078 CE (*wink wink*), which currently is clamping down on alternate and non-system-conformative life styles.
 The gameplay itself will take place entirely inside this state's rundown and partially corrupted cyberspace.
@@ -26,9 +24,9 @@ By 2078, the federation and especially its shiny capital Neosibirsk have turned 
 
 >The increasing corruption and (not anymore benign) neglect have also begun to negatively affect the state-controlled cyberspace; once hailed as groundbreaking and one of the best of its kind, the network has - aside from what's needed / for whatever reason directly maintained by the techno-oligarchs - declined massively and is but a shadow of its former self. Some damage was done by outright criminals, some by anti-government hackers, some by sheer stupidity; in the end it turned everything off the main roads into dangerous if not outright hostile territory.
 
-## II.3 Story
+## II.2 Story
 
-### II.3.1 In a Nutshell
+### II.2.1 In a Nutshell
 
 You take on the role of a member of the - albeit now defunct - band _Cyberean_, which hasn't made itself many friends among the corrupt techno-autocratic regime. One day your music gets apparently wiped from existence and your band members seem to have mysteriously disappeared as well. You get contacted by one of your former mates who offers you a chance to recover both your music and your friends, which you decide to take, eventually.
 
@@ -36,7 +34,7 @@ You use your slavic hacker skills to dive into the dangerous place that is the S
 
 Each level you recover the signature song of one of your former partners in crime alongside a lead to their whereabouts; each time you have to dive deeper, each time the dark alleys of cyberspace become more openly hostile to your endeavours.
 
-### II.3.2 In a Coconut Shell
+### II.2.2 In a Coconut Shell
 
 The game begins as the protagonist Vasily opens up his mails folder to find that his old friend and bandmate Igor has sent him a message, laying out that the - apparently - the government has over night erased their old music from the web and might be targetting the ones who created it in the first place.
 Igor wants to both inform/warn his friend because he knows Vasily always was a little lightheaded and naive and because he thinks they shouldn't accept this fate.
