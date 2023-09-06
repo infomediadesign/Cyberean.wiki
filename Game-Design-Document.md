@@ -253,11 +253,11 @@ The pause menu - accessible by pressing esc during story or gameplay sequences i
 
 * Resume
 
-* Retry (Basically counts as one 'death'; resets the player to spawn).
+* Retry
 
-* Main Menu (leads to the main menu).
+* Main Menu
 
-* Quit Game (which closes the application).
+* Quit Game
 
 'Resume' closes the pause menu and continues the game (alternatively done by just hitting ESC).
 'Retry' basically kills the avatar and thus resets him to the spawn, reducing his life count by 1 (and option to admit defeat/try better/get out of potential softlocks should they arise despite the team's best efforts :^)).
