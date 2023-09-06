@@ -225,8 +225,11 @@ A simple top-to-bottom sorted menu screan featuring the following points:
 * Quit
 
 'Start Game' will send the player into the main game, beginning with the intro story sequence.
+
 'Level Select' will send the user to the respective sub-menu (s. further down).
+
 'Quit' closes the game.
+
 'Credits' opens up the game's animated credits screen.
 
 Further featured on the main menu are two sound sliders; one for music, one for the sound effects.
@@ -260,8 +263,12 @@ The pause menu - accessible by pressing esc during story or gameplay sequences i
 * Quit Game
 
 'Resume' closes the pause menu and continues the game (alternatively done by just hitting ESC).
+
 'Retry' basically kills the avatar and thus resets him to the spawn, reducing his life count by 1 (and option to admit defeat/try better/get out of potential softlocks should they arise despite the team's best efforts :^)).
+
 'Main Menu' returns the player to the main menu.
+
+
 'Quit Game' closes the application.
 
 Further featured are the same two sound sliders as in the main menu; one for music, one for the sound effects.
@@ -279,7 +286,9 @@ The game over screen consists of a simple black and a 'GAME OVER' message in red
 * Quit Game
 
 'Retry' lets the player restart at level 1 with his lifes restored to 3.
+
 'Quit to Main' lets the player return to the main menu.
+
 'Quit Game' closes the application.
 
 # VII Controls
