@@ -418,7 +418,7 @@ The most influential mega corp of Siberia. Has a menacing red&black triangle as 
 
 Controls - at least attempts to - cyberspace in name of the state.
 
->Scrapped due to not longer being needed / simplification of story-telling.
+>'Scrapped' due to not longer being needed / simplification of story-telling. Still theoretically canon, just doesn't appear and doesn't warrant mention in world-building due to its diminished role.
 
 #### Nestor, the corp's handyman
 
