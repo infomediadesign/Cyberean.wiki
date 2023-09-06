@@ -373,12 +373,33 @@ The game was stripped to its bare necessities, meaning analyzing the different g
 
 Since Cyberean is a pixel, tile based game, the game art is implemented by creating a .json format of the different layers, which would then be sacked on top of each other and "drawn" on the screen. This granted us the opportunity to, for example, create a collision layer, which we could then apply the logic to in order to actually be a boundary for the player character and the different enemy types.   
 
-# X Market Prospects
+# X Design-Dystopian Scrapyard
 
-## X.1 Target Audience
+>Some of the ideas formerly featured in this GDD, scrapped for whatever reason which might be stated here as well... just in case you miss them somewhere else.
 
-The game doesn't necessarily 'target' a specific audience group, but it's supposed to create special interest among indie game and pixel art fans in general, possibly increased for those with a faible for cyberpunk, original MIDI music, retro enthusiasts and/or puzzlers.
+## X.1 Additional Game States / Menus
 
-## X.2 Selling Points
+#### Title Screen
 
-[UNIQUE SETTING with appropriate ART & MUSIC] [SHORT BUT ENGAGING STORY (that doesn't take itself _too_ seriously unlike some other cyberpunk content)]
+An animated title screen featuring the aurora-lit skyline of Neosibirsk and the **_Cyberean_**-Logo glitching in.
+
+#### Options Menu
+
+#### (Dedicated) Music Library
+
+## X.2 Additional Enemies
+
+### X.2.1 In-game
+
+#### Corp Antivirus
+
+The Corp Antivirus (1x1) will - after a short delay - lock onto the avatar and try to reach it. It has access to the same tiles as it (aka it can 'clear' tiles on its own, but at much reduced speed) - it will mark a tile it's working on and not unlock from the target tile until it's cleared - but will do so withouth second thoughts, potentially killing itself on contact with mines or Malware. It's not affected in any way by firewalls and rogue antivirus programs.
+Should a Corp Antivirus die to environmental hazards it will respawn at its initial location after a short amount of time.
+
+>Scrapped due to being relatively complicated - making it hard to realise for our already overworked programming team - and also hard to implement due to its "all-destroying" nature.
+
+### X.2.2 Lore-wise
+
+#### The DONUT conglomerate
+
+#### Nestor, the corp's handyman
