@@ -146,7 +146,7 @@ Should a boulder 'fall' on the player - meaning that the **potential** move to t
 > It's important to remember at this point, that enemies - broken down - are nothing more than obstacles following their own "physics" aka a certain behavioural pattern.
 Data-chans are enemies in a sense.
 
-##### Data-Highways
+##### Data highways
 
 Level 3 features data highways, where Data-chan clusters will respawn at the edges of the level and therefor pass continuously - meaning 'in continuous intervals' - through the level along pre-cleared paths until the despawn at the other end (for more s. V. or level 3's dedicated level guide).
 
