@@ -114,7 +114,7 @@ It's further designed around basic intervals to keep things simple, although the
 
 ### IV.1.2 _Boulder Dash_ core gameplay
 
-> In the following, the mechanics and principles that are more or less taken directly from - or can be found almost identically in - the original and thus turn it into a _'Boulder Dash-like'_, are listed.
+> In the following, the mechanics and principles that are more or less taken directly from - or can be found almost identically in - the original and thus turn it into a _'Boulder Dash_-like', are listed.
 
 **_Cyberean_** is entirely tile-based, meaning that every action - movement, collision, damaging effects etc. - on screen is tied to specific _tiles_ (32x32p), never individual pixels.
 The player controls an avatar which occupies one tile itself and moves said avatar freely - well, limited to horizontal and vertical - through a space that is made up entirely out of one-tile-spaces/objects as well.
@@ -124,11 +124,11 @@ The goal of the game(s) lies in moving through a given space, collecting a given
 
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
-Should the player succumb to one of the more dangerous obstacles, they will loose 1 out of 3 lives; resetting them to the spawn of the level they're currently in.
+Should the player succumb to one of the more dangerous obstacles, they will loose 1 out of 3 lifes; resetting them to the spawn of the level they're currently in.
 
 Clearing a level will award 1 life to the player (should they have less than the initial/max 3 of course).
 
-Should he run out of lives, he'll be presented with a game over screen (s. under VI), through which he'll be able to either return to the main menu, retry (the level he failed in/at) or quit the game.
+Should he run out of lives, he'll be presented with a game over screen (s. under VI), through which he'll be able to either return to the main menu, retry (restarting the game from level 1 with 3 lifes) or quit the game.
 
 ### IV.1.3 Obstacles
 
