@@ -162,20 +162,14 @@ Firewalls aren't affected by the usual movement constraints; e.g. they can move 
 #### Cryptomining Bomb
 
 The Cryptomining Bomb (1x1) acts similar to Data-chans - it will follow the flow of the data stream and is itself impassable by the avatar. However, it can be touched and further _moved/shoved_ on contact. If it 'falls' MORE than 1 tile onto an occupied (blocked/filled/occupied by avatar) tile it will detonate, potentially affecting a 3x3 space around it - limited by 'blocked'/wall tiles, destroying everything - including enemies - except 'blocked'/wall tiles and firewalls. and potentially killing the avatar. The explosion will also trigger any other cryptomining bomb that's affected by it, potentially causing a chain reaction.
-[On some levels there are bomb dispensers that will respawn their linked bomb once the initial one detonates.]
 
-#### Malware [ON HOLD!]
+#### Malware
 
 Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase after the avatar for a certain amount of tiles until it disintegrates into its 3 1-tile versions of itself, which spreads rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact will kill the avatar.
 
 #### Rogue Antivirus
 
 The Rogue Antivirus (1x1) patrols the level along the borders of clear space it has access to, killing the avatar should it get caught.
-
-#### Corp Antivirus [ON HOLD!]
-
-The Corp Antivirus (1x1) will - after a short delay - lock onto the avatar and try to reach it. It has access to the same tiles as it (aka it can 'clear' tiles on its own, but at much reduced speed) - it will mark a tile it's working on and not unlock from the target tile until it's cleared - but will do so withouth second thoughts, potentially killing itself on contact with mines or Malware. It's not affected in any way by firewalls and rogue antivirus programs.
-Should a Corp Antivirus die to environmental hazards it will respawn at its initial location after a short amount of time.
 
 ## IV.2 Unique / new mechanics
 
@@ -441,3 +435,11 @@ Controls - at least attempts to - cyberspace in name of the state.
 Mid-level employee of DONUT, responsible for hunting down/handling the _Cyberean_ members. Agrees that government censorship has reached ridiculous levels and also hates having to meddle in cyberspace affairs. Would have appeared in person during the final story sequence.
 
 >Scrapped due to changes in the story (and to reduce work for the art department).
+
+X.3 Specials
+
+#### Bomb Dispenser
+
+Tiles respawning cryptomining bombs.
+
+>Scrapped due to not being implemented in the level's final designs and coding time constraints.
