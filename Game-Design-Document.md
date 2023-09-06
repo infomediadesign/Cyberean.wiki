@@ -237,16 +237,21 @@ Further featured on the main menu are two sound sliders; one for music, one for 
 
 ### Level Select
 
-The level selection menu will consist of 4 boxes where each _cleared_ level will find a place, represented by a small picture.
-The player can select one of the boxes using WASD and - by pressing space/enter - select a level to play, which they'll get thrown into directly, bypassing any story sequence up until that point.
+The level select consists of 8 buttons, arranged circular in pairs of two; each pair being linked (and marked) to one level.
 
-Additionally, the player may choose to return to the main menu.
+>The menu is designed as a vinyl record. One might imagine it as one of the band's record with the four songs on it.
+
+One of the two may be used to enter a level directly; the other will play the level's individual music.
+
+Through that, the level select doubles as a music library, allowing the user access to the hand-crafted music without any hindrances and additional SFX.
+
+The player may choose to return to the main menu by pressing ESC.
 
 ### Pause Menu / Interface
 
 The pause menu - accessible by pressing esc during story or gameplay sequences in the main game - consists of a desaturising overlay and a simplistic top-to-bottom list menu (centered on the screen), featuring the following points:
 
-* Resume.
+* Resume
 
 * Retry (Basically counts as one 'death'; resets the player to spawn).
 
@@ -254,13 +259,28 @@ The pause menu - accessible by pressing esc during story or gameplay sequences i
 
 * Quit Game (which closes the application).
 
+'Resume' closes the pause menu and continues the game (alternatively done by just hitting ESC).
+'Retry' basically kills the avatar and thus resets him to the spawn, reducing his life count by 1 (and option to admit defeat/try better/get out of potential softlocks should they arise despite the team's best efforts :^)).
+'Main Menu' returns the player to the main menu.
+'Quit Game' closes the application.
+
 Further featured are the same two sound sliders as in the main menu; one for music, one for the sound effects.
 
 >Same navigation as in the main menu.
 
 ### Game Over
 
-The game over screen consists of [a simple black screen?] with the corp logo and a 'GAME OVER' message, both in red and - after a short delay - appearing buttons 'Quit', 'Return to Main Menu' and 'Retry', the last of which will restart the current level, returning the stage to its original state and the player's lives to 3.
+The game over screen consists of a simple black and a 'GAME OVER' message in red and - after a short delay appearing - buttons:
+
+* Retry
+
+* Quit to Main
+
+* Quit Game
+
+'Retry' lets the player restart at level 1 with his lifes restored to 3.
+'Quit to Main' lets the player return to the main menu.
+'Quit Game' closes the application.
 
 # VII Controls
 
