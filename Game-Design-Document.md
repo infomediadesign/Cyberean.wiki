@@ -212,64 +212,51 @@ Level IV features a lot of gravity switches and areas reliant on proper handling
 
 # VI Global States
 
-### Title Screen [?]
-
-[DEPENDING ON ARTISTS!] When started, the game will initially display a photogenic title screen, only displaying the game logo and a small 'press space to continue' message on top of a aesthetically pleasing background.
-
-Following the instruction, the player will enter the main menu screen.
-
 ### Main Menu
 
-Features top-to-bottom menu points (again under the game logo, placed on top of an animated background).
+A simple top-to-bottom sorted menu screan featuring the following points:
 
--> Play
+* Start Game
 
--> Music Library
+* Level Select
 
--> Level Selection
+* Credits
 
--> Settings
+* Quit
 
--> Quit
-
-'Play' will send the player into the main game, beginning with the intro story sequence.
-'Music Library', 'Level Selection' and 'Options' will send the user to the respective sub-menus (s. further down).
+'Start Game' will send the player into the main game, beginning with the intro story sequence.
+'Level Select' will send the user to the respective sub-menu (s. further down).
 'Quit' closes the game.
+'Credits' opens up the game's animated credits screen.
 
-### Settings
+Further featured on the main menu are two sound sliders; one for music, one for the sound effects.
 
-The options menu consists of:
+>All menu points can be reached using the classic WASD / arrow key navigation scheme and must then be actively selected using enter/space.
 
--> Two adjustable volume bars; one for SFX and one for the in-game music.
+>This means that one must actively select one of the two volume bars, then adjust them using A & D / the left & right arrow key and then confirm and in turn deselect the volume bar using space or enter.
 
--> An appropriate picture explaining the control scheme for those who are too lazy to try.
-
--> A 'return to main menu'/'return to game' option, depending on through which the player entered.
-
-### Level Selection
+### Level Select
 
 The level selection menu will consist of 4 boxes where each _cleared_ level will find a place, represented by a small picture.
 The player can select one of the boxes using WASD and - by pressing space/enter - select a level to play, which they'll get thrown into directly, bypassing any story sequence up until that point.
 
 Additionally, the player may choose to return to the main menu.
 
-### Music Library
-
-The music library menu will - similar to the level selection - consist of [???] boxes, each containing the music track for the menus [?] and later on the cleared levels.
-
-Likewise, it also features a button enabling return to the main menu.
-
 ### Pause Menu / Interface
 
-The pause menu - accessible by pressing esc during story or gameplay sequences in the main game - consists of a desaturising overlay and a simplistic top-to-bottom list menu (centered on the screen), featuring:
+The pause menu - accessible by pressing esc during story or gameplay sequences in the main game - consists of a desaturising overlay and a simplistic top-to-bottom list menu (centered on the screen), featuring the following points:
 
--> Continue (continues the game).
+* Resume.
 
--> Settings (leads to the options menu).
+* Retry (Basically counts as one 'death'; resets the player to spawn).
 
--> Main Menu (leads to the main menu).
+* Main Menu (leads to the main menu).
 
--> Quit Game (which closes the application).
+* Quit Game (which closes the application).
+
+Further featured are the same two sound sliders as in the main menu; one for music, one for the sound effects.
+
+>Same navigation as in the main menu.
 
 ### Game Over
 
@@ -283,7 +270,7 @@ WASD (or the arrow keys) are used to navigate through both the simple menu space
 
 > A & D (/ left and right arrow keys) are also used to adjust volume settings in the main menu!
 
-P will pause the game - incl. story sequences - and enable access to the pause screen/menu (s. VI).
+ESC / P will pause the game - incl. story sequences - and enable access to the pause screen/menu (s. VI).
 
 The space bar and enter key are used interchangably to select menu points and continue through text sequences.
 
