@@ -277,15 +277,15 @@ The game over screen consists of [a simple black screen?] with the corp logo and
 
 # VII Controls
 
-_Cyberean_ is played entirely via keyboard - more precisely _esc_, _W A S D_ and _space_ interchangably with _enter_.
+_Cyberean_ is played entirely via keyboard - more precisely _esc_, _W A S D_, interchangably with the arrow keys, _P_ and _enter_. It does not support mouse / cursor inputs.
 
-WASD is used to navigate through both the simple menu spaces and the levels themselves, the four different keys appropriately linked to one of the four movement directions for the avatar (W - up, S - down, A - left, D - right).
+WASD (or the arrow keys) are used to navigate through both the simple menu spaces and the levels themselves, the four different keys appropriately linked to one of the four movement directions for the avatar.
 
-> A & D are also used to adjust volume settings in the options menu!
+> A & D (/ left and right arrow keys) are also used to adjust volume settings in the main menu!
 
-Escape will be usable through gameplay and story sequences in order to pause the game / access the pause menu.
+P will pause the game - incl. story sequences - and enable access to the pause screen/menu (s. VI).
 
-The space bar and enter key are used interchangably to select menu points.
+The space bar and enter key are used interchangably to select menu points and continue through text sequences.
 
 # VIII User Interface
 
