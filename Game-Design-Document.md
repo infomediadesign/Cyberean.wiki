@@ -436,7 +436,7 @@ Mid-level employee of DONUT, responsible for hunting down/handling the _Cyberean
 
 >Scrapped due to changes in the story (and to reduce work for the art department).
 
-X.3 Specials
+## X.3 Additional Level Elements
 
 #### Bomb Dispenser
 
