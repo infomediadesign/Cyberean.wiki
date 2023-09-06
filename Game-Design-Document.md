@@ -345,15 +345,15 @@ https://tinyurl.com/2nnk9fny
 
 The coding language of choice for Cyberean has been C++, for multiple reasons. 
 
-### IX.3.2 Coding Style-Guide
+### IX.3.2 Coding Style Guide
 
 In order to guarantee consistency, the programming team has decided on a coherent naming convention, this being, e.g. mainMenu, canMoveTo, and so on. 
 
 ### IX.3.3 Coding Structure
 
-The game was stripped to its bare necessities, meaning analyzing the different game-states, and breaking it down even further. A main menu class was born, which the programmers could then use as an inspiration for the e.g. pause screen. Same for the player and the enemy classes. It was at this stage, where the logic of how the different elements interact with each other was thought of and implemented, e.g. collision, and what should collide with what. 
+The game was stripped to its bare necessities, meaning analyzing the different game-states and breaking them down even further. A main menu class was born, which the programmers could then use as an inspiration for the e.g. pause screen. Same for the player and the enemy classes. It was at this stage, that the logic of how the different elements interact with each other was thought of and implemented, e.g. collision, and what should collide with what. 
 
-### IX.3.4 The marriage of Code and Art
+### IX.3.4 The Marriage of Code and Art
 
 Since Cyberean is a pixel, tile based game, the game art is implemented by creating a .json format of the different layers, which would then be sacked on top of each other and "drawn" on the screen. This granted us the opportunity to, for example, create a collision layer, which we could then apply the logic to in order to actually be a boundary for the player character and the different enemy types.   
 
