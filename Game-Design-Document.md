@@ -192,6 +192,10 @@ For example, level _X_ might feature an upward stream in the right lower corner,
 
 # V Game Progression
 
+## V.1 General Game State Progression
+
+## V.2 Gameplay Progression
+
 **_Cyberean_** aims to introduce its mechanics through direct experience rather than special tutorials or something similar.
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
 The basic rules always stay the same - player movement, enemy behaviour etc.; aimed for complexity must be achieved through level design alone.
