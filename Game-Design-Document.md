@@ -123,6 +123,7 @@ The goal of the game(s) lies in moving through a given space, collecting a given
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
 Should the player succumb to one of the more dangerous obstacles, they will loose 1 out of 3 lifes; resetting them to the spawn of the level they're currently in.
+They will enter a state of invulnerabilty (marked by the avatar having lower opacity) until the player enters another (any) input.
 
 Clearing a level will award 1 life to the player (should they have less than the initial/max 3 of course).
 
