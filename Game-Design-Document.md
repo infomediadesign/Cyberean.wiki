@@ -103,18 +103,18 @@ Eventually, the group ends up on the platforms of the next metro station and - o
 
 ## IV.1 Core
 
-As per our given objective, the core mechanics and thus partially the gameloop are 'heavily inspired' by the classic title _Boulder Dash_ (1984) by Peter Liepa and Chris Gray. However, **_Cyberean_** doesn't differ only in matters of aesthetics, though; it instead modifies and builds upon the original's core mechanics and adds some of its own.
+As per our given objective, the core mechanics and thus partially the gameloop are 'heavily inspired' by the classic title _Boulder Dash_ (1984) by Peter Liepa and Chris Gray. However, **_Cyberean_** doesn't differ only in matters of aesthetics; it instead modifies and builds upon the original's core mechanics and adds some of its own.
 
 ### IV.1.1 The scope and pace of things
 
 **_Cyberean_** is a single, fixed screen game, working around a target resolution of 1280x960p (40x30 32x32p tiles).
 > Substracting a frame (32p width) and an additional GUI bar (64p width) at the bottom of the game screen this leaves room for levels of 38x27 tiles.
 
-It's further designed around basic intervals to keep things simple, although the game offers a refresh rate of 60/s.
+It's further designed around basic intervals to keep things simple, although the game technically offers a refresh/update rate of 60/s.
 
 ### IV.1.2 _Boulder Dash_ core gameplay
 
-> In the following, the mechanics and principles that are more or less taken directly from - or can be found almost identically in - the original, are listed.
+> In the following, the mechanics and principles that are more or less taken directly from - or can be found almost identically in - the original and thus turn it into a _'Boulder Dash-like'_, are listed.
 
 **_Cyberean_** is entirely tile-based, meaning that every action - movement, collision, damaging effects etc. - on screen is tied to specific _tiles_ (32x32p), never individual pixels.
 The player controls an avatar which occupies one tile itself and moves said avatar freely - well, limited to horizontal and vertical - through a space that is made up entirely out of one-tile-spaces/objects as well.
