@@ -209,8 +209,7 @@ The player will start the game in the main menu, through which he can access the
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
 The basic rules always stay the same - player movement, enemy behaviour etc.; further complexity must be achieved through level design.
 
-![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/bccb7875-ae85-4d6b-a180-54bb816cd66c)
-
+![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/02f2a463-c232-41c8-b1ee-2456053cb83e)
 
 ### Level I
 
