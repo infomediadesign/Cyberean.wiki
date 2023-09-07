@@ -209,6 +209,8 @@ The player will start the game in the main menu, through which he can access the
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
 The basic rules always stay the same - player movement, enemy behaviour etc.; further complexity must be achieved through level design.
 
+![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/de88419b-5c0a-40f9-be7f-121d86b4511c)
+
 ### Level I
 
 The first level introduces Data-chan / the boulders as well as relatively static enemies in form of the rogue antivirus and the firewall, both of which are relatively easy to avoid, and exclusively features puzzling/maneuvering sequences contained to/in specific small areas of the map (and therefor not, potentially, negatively impacting others).
