@@ -122,7 +122,11 @@ Fundamentally, the level space consists of 3 different subsets of tiles: **1)**'
 
 The goal of the game(s) lies in moving through a given space, collecting a given number of items - in **_Cyberean_** consisting of/represented by shiny floating notes - that are located in increasingly more difficult to reach positions throughout the level; once the player has collected all four of them, the representation of one of the other bandmates will appear on a marked position, creating the final goal for each level, which the player must reach to finally clear it.
 
-> **Every interaction is done via an object (e.g. the avatar) moving onto a different object (e.g. the notes) while following the different objects' specific set of rules**.
+>Broken down the core gameplay loop can be understood as shown below:
+
+![Flow_Chart_Game_Loop](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/e061c183-349a-4689-bd23-e3d5776f0618)
+
+Every **interaction** is done via an object (e.g. the avatar) moving onto a different object (e.g. the notes) while following the different objects' specific set of rules.
 
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
