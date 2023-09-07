@@ -255,9 +255,9 @@ Puzzle solving through and - generally - usage of the 'gravity switch' mechanic 
 
 #### Level II
 
-##### Overview
+##### _Overview_
 
-##### Run-through
+##### _Run-through_
 
 Level II requires the player to think much further ahead than in the first level and uses more gravity switches, which are used in tandem with the newly introduced enemy - the cryptobomb - to create the level's puzzles.
 
@@ -265,9 +265,9 @@ The player must learn how the bombs work, that they can be used to his advantage
 
 #### Level III
 
-##### Overview
+##### _Overview_
 
-##### Run-through
+##### _Run-through_
 
 Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.
 
@@ -277,9 +277,9 @@ An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as
 
 #### Level IV
 
-##### Overview
+##### _Overview_
 
-##### Run-through
+##### _Run-through_
 
 Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
