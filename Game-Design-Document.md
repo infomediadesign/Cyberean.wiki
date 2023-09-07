@@ -245,11 +245,19 @@ Potential initial feelings of being overwhelmed are intentional; the player is s
 
 #### Level I
 
+##### Overview
+
+##### Run-through
+
 The first level introduces Data-chan / the boulders as well as relatively static enemies in form of the rogue antivirus and the firewall, both of which are relatively easy to avoid, and exclusively features puzzling/maneuvering sequences contained to/in specific small areas of the map (and therefor not, potentially, negatively impacting others).
 
 Puzzle solving through and - generally - usage of the 'gravity switch' mechanic is rather limited; the player must only understand it and practice it once or twice so they get to understand the mechanic.
 
 #### Level II
+
+##### Overview
+
+##### Run-through
 
 Level II requires the player to think much further ahead than in the first level and uses more gravity switches, which are used in tandem with the newly introduced enemy - the cryptobomb - to create the level's puzzles.
 
@@ -257,7 +265,11 @@ The player must learn how the bombs work, that they can be used to his advantage
 
 #### Level III
 
-[Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.][REPLACE IF MALWARE IS SCRAPPED!!!]
+##### Overview
+
+##### Run-through
+
+Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.
 
 After this area, the player is confronted by multiple puzzles, requiring knowledge acquired by playing through the previous game segments, albeit in a relatively clearly communicated and laid out manner.
 
@@ -265,9 +277,11 @@ An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as
 
 #### Level IV
 
-Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
+##### Overview
 
-Level IV features a lot of gravity switches and areas reliant on proper handling of them; the first stage to feature _kinda_ 'mean-spirited' traps by intentionally clustering a lot of elements together.
+##### Run-through
+
+Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
 # VI Global States
 
