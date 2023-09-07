@@ -3,19 +3,16 @@
 _also known as 'the big moles'_:
 
 **Selina Andric**
-> Organisation & Art Direction
+> Organisation & Lead Game Art
 
 **Timo Körner**
-> Mechanical & Level Design, Writing
+> Mechanical & Level Design, Writing, Artist
 
 **Ashraf Lehawany**
-> Programming & Music
+> Lead Programming
 
 **Lukas Schweinfurt**
 > Programming & Music
-
-**Victor Niederstein Alvarez**
-> Artist
 
 # Project Scope
 
@@ -63,7 +60,7 @@ Level Design will be done - after conceptualisation - via Tiled, as prescribed b
 
 ### Graphics
 
-Concept Art will be created using ProCreate on iPad Pro. [Partially???]
+Concept Art will be created using ProCreate on the iPad Pro.
 
 Aseprite will be used to create all pixel art content for the game - including tile sets, characters & enemies as well as animations.
 
