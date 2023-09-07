@@ -209,6 +209,9 @@ The player will start the game in the main menu, through which he can access the
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
 The basic rules always stay the same - player movement, enemy behaviour etc.; further complexity must be achieved through level design.
 
+![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/bccb7875-ae85-4d6b-a180-54bb816cd66c)
+
+
 ### Level I
 
 The first level introduces Data-chan / the boulders as well as relatively static enemies in form of the rogue antivirus and the firewall, both of which are relatively easy to avoid, and exclusively features puzzling/maneuvering sequences contained to/in specific small areas of the map (and therefor not, potentially, negatively impacting others).
@@ -236,6 +239,8 @@ Level IV doesn't introduce new mechanics but instead combines all previous chall
 Level IV features a lot of gravity switches and areas reliant on proper handling of them; the first stage to feature _kinda_ 'mean-spirited' traps by intentionally clustering a lot of elements together.
 
 # VI Global States
+
+![Flow_Chart_Game_States](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/68c0c010-e314-49dc-bf81-5fb6c9072c51)
 
 ### Main Menu
 
