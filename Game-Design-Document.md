@@ -124,7 +124,7 @@ The goal of the game(s) lies in moving through a given space, collecting a given
 
 >Broken down the core gameplay loop can be understood as shown below:
 
-![Flow_Chart_Game_Loop](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/e061c183-349a-4689-bd23-e3d5776f0618)
+[!!!!!!!!!!!!!!!!]
 
 Every **interaction** is done via an object (e.g. the avatar) moving onto a different object (e.g. the notes) while following the different objects' specific set of rules.
 
@@ -239,7 +239,7 @@ Level IV features a lot of gravity switches and areas reliant on proper handling
 
 # VI Global States
 
-![Flow_Chart_Game_States](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/68c0c010-e314-49dc-bf81-5fb6c9072c51)
+[!!!!!!!!!!!!!!!!!!!]
 
 ### Main Menu
 
