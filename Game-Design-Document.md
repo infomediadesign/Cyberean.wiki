@@ -182,7 +182,7 @@ The Rogue Antivirus (1x1) patrols the level (counterclockwise) along the borders
 
 ## IV.2 Unique / new mechanics
 
-Each level has a unique and sometimes changing "gravity system" - changing data streams. These are the basis for most of **_Cyberean_**s puzzling.
+Each level has a unique and sometimes changing "gravity system" - changing data streams. These are the basis for most of **_Cyberean_**'s puzzling.
 
 For example, level _X_ might feature an upward stream in the right lower corner, while the rest of the level 'flows' towards the left side of the screen, while level _Z_ might feature a generally downwards data flow direction with a middle section being 'switchable' between left- and right.
 
