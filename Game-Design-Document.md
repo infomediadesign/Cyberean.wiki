@@ -336,7 +336,14 @@ The space bar and enter key are used interchangably to select menu points and co
 
 ## VIII.1 Graphical
 
-While central gameplay info shall be relayed within the game space itself, the player will be provided with additional basic info through an info bar at the bottom of the screen, featuring - from left to right - an objective counter (x/y), a stage counter  and a lives/remaining tries counter (z), made up of both a numerical counter and a classic hearts collection.
+Everything outside the actual ongoings of the level will be provided through an info bar at the bottom of the screen, featuring (from left to right):
+
+* An objective counter in the form of outlined notes, further indicating what the player's objective is should it not be successfully conveyed through the intro sequence / should the player have accessed the level through the level selection and skipped the introduction. The notes will get filled up when the player collects them in the level.
+
+* An info text displaying which level the player is currently operating in (e.g.: 'LEVEL I').
+
+* A player life counter consisting of three filled out hearts. Should the player loose a life, one of the hearts will become empty (again, continuously from left to right).
+>Number of lifes displayed according to the general rules (s. IV.1.2).
 
 ## VIII.2 Audio
 
