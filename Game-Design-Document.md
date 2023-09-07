@@ -28,6 +28,8 @@ By 2078, the federation and especially its shiny capital Neosibirsk have turned 
 
 ### II.2.1 In a Nutshell
 
+>“The ex lead singer of a band follows the traces of his former colleagues and their music that have gone missing into a long-neglected cyberspace, which he must carefully navigate – manipulating data flows and avoiding falling victim to one of numerous obstacles – in order to find out what happened and recover both.“
+
 You take on the role of a member of the - albeit now defunct - band _Cyberean_, which hasn't made itself many friends among the corrupt techno-autocratic regime. One day your music gets apparently wiped from existence and your band members seem to have mysteriously disappeared as well. You get contacted by one of your former mates who offers you a chance to recover both your music and your friends, which you decide to take, eventually.
 
 You use your slavic hacker skills to dive into the dangerous place that is the Siberian cyberspace where you hope to find traces of both your music and your lost band mates.
