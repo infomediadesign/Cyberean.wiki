@@ -231,6 +231,10 @@ This basic form is then further divided into small segments, often corresponding
 
 >However, this can be seen as failing the level - it's just too hard to implement a mechanic that realises such a failure for the player. They must therefore admit defeat themselves and use the 'Restart' option in the pause menu.
 
+Each level baring the last introduces a certain mechanic/enemy and tries to teach the player everything they need to know about it as they will re-appear together in the final level 4.
+
+>For details s. beat chart and level descriptions below!
+
 #### Level Progression Beatchart
 
 ![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/de88419b-5c0a-40f9-be7f-121d86b4511c)
