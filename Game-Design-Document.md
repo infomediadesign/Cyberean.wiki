@@ -170,13 +170,13 @@ If the bomb falls only 1 tile, it will play a short animation, indicating its vo
 
 #### Malware
 
-Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase snake-like (meaning: it will 'stay in shape', s. also the classic game **_Snake_**) after the avatar for 1.5s until it dissipates, spreading rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact - with either the Malware or its dissipating particles - will kill the avatar.
+Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase snake-like (meaning: it will 'stay in shape', s. also the classic game **_Snake_**) after the avatar for 1.5s **[AT GIVEN SPEED?]** until it dissipates, spreading rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact - with either the Malware or its dissipating particles - will kill the avatar.
 
 >While the Malware in its "solid snake" form will have to follow established movement rules (the same as the avatar's), its dissipating shadow does not and may move diagonally and ignore potential collision, albeit still setting off cryptobombs!
 
 #### Rogue Antivirus
 
-The Rogue Antivirus (1x1) patrols the level (counterclockwise) along the borders of any clear space it has access to, killing the avatar should it get caught.
+The Rogue Antivirus (1x1) patrols the level (counterclockwise) along the borders of any clear space it has access to, **[AT A PACE OF?]** killing the avatar should it get caught.
 
 >It does not feature any special interactions with other enemies/obstacles. Malware gets treated as occupied space.
 
@@ -189,7 +189,6 @@ For example, level _X_ might feature an upward stream in the right lower corner,
 **Some of these flow direction spaces may get switched - always in the opposite direction - by moving the avatar on special 'switch' tiles.**
 
 **The flow direction of each data stream will be signalled by visible traces - either running vertically or horizontally.**
-
 
 
 # V Game Progression
@@ -305,7 +304,7 @@ Further featured are the same two sound sliders as in the main menu; one for mus
 
 ### Game Over
 
-The game over screen consists of a simple black and a 'GAME OVER' message in red and - after a short delay appearing - buttons:
+The game over screen consists of a simple black background on which the individual death animation - depending on what caused the player's final failure - plays (as a magnified version) and a 'GAME OVER' message in red as well as - after a short delay appearing - the following buttons:
 
 * Retry
 
