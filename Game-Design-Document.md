@@ -209,7 +209,13 @@ The player will start the game in the main menu, through which he can access the
 
 **_Cyberean_** aims to introduce its mechanics through direct experience rather than special tutorials or something similar.
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
+The only 'tutorial message' the player will receive (during the intro story sequence) hints at the notes being the 'to-collect' items aka what's needed to progress.
+
 The basic rules always stay the same - player movement, enemy behaviour etc.; further complexity must be achieved through level design.
+
+>It's assumed that the player will be familiar enough with video games that he will try the classic movement options (WASD, arrow keys) on his own, without needing explicit instructions. _The spawn location of each level is safe and nothing bad will happen to the player until he moves out of it_.
+
+#### Level Progression Beatchart
 
 ![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/de88419b-5c0a-40f9-be7f-121d86b4511c)
 
