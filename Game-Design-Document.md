@@ -186,6 +186,8 @@ The Rogue Antivirus (1x1) patrols the level (counterclockwise) along the borders
 
 >It does not feature any special interactions with other enemies/obstacles. Malware gets treated as occupied space.
 
+>It has the added ability to redirect itself to a wall should it - for whatever reason - get lost in open space (or sth. similar).
+
 ## IV.2 Unique / new mechanics
 
 Each level has a unique and sometimes changing "gravity system" - changing data streams. These are the basis for most of **_Cyberean_**'s puzzling.
