@@ -285,9 +285,16 @@ The player may choose to return to the main menu by pressing ESC.
 
 #### Gameplay Sequences
 
-Gameplay Sequences 
+Gameplay sequences consist of the player navigating the levels described in **V.2** according to the rules and principles stated in **IV**.
+Each gameplay sequence has its tied story sequence, which automatically gets accessed when reaching the end point of a level.
 
 #### Story Sequences
+
+Story sequences are kept minimalistic; the character models (all who appear in a given scene) appear static on a black background, getting highlighted should they actively talk.
+
+The story is told in a simple text box with an equally simple 'progressing' effect, which can be manually skipped by the player using SPACE/ENTER (to speed things up).
+
+All story sequence text feature a notably different last line that marks it as the end of a story sequence; pressing ENTER/SPACE once more will lead the player into the next gameplay sequence or - in case of the last level/last story sequence - back to the main menu.
 
 ### Pause Menu / Interface
 
