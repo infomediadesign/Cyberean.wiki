@@ -154,7 +154,7 @@ Data-chans are enemies in a sense.
 
 ##### Data highways
 
-Level 3 features data highways, where Data-chan clusters will respawn at the edges of the level and therefor pass continuously - meaning 'in continuous intervals' - through the level along pre-cleared paths until the despawn at the other end (for more s. V. or level 3's dedicated level guide).
+Level 3 features data highways, where Data-chan clusters will respawn at the edges of the level and therefor pass continuously - meaning 'in continuous intervals' - through the level along pre-cleared paths until the despawn at the other end (for more s. V.2.2).
 
 **_Cyberean_** further features a small variety of additional obstacles/enemies:
 
@@ -207,6 +207,8 @@ The player will start the game in the main menu, through which he can access the
 
 ## V.2 Gameplay Progression
 
+### V.2.1 General
+
 **_Cyberean_** aims to introduce its mechanics through direct experience rather than special tutorials or something similar.
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
 The only 'tutorial message' the player will receive (during the intro story sequence) hints at the notes being the 'to-collect' items aka what's needed to progress.
@@ -215,23 +217,37 @@ The basic rules always stay the same - player movement, enemy behaviour etc.; fu
 
 >It's assumed that the player will be familiar enough with video games that he will try the classic movement options (WASD, arrow keys) on his own, without needing explicit instructions. _The spawn location of each level is safe and nothing bad will happen to the player until he moves out of it_.
 
+### V.2.2 Level Progression Guide
+
+As already stated in **IV**, the goal of each level is to collect four collectibles (in the form of notes), scattered throughout the level, activating the level exit, which the player must then reach in order to proceed to the next sequence (story/level).
+
+Each level has a certain theme to it and is clearly distinguishable from the others, most strikingly by its unique colour scheme and its general geometric form.
+
+>The basic geometric layout of a level also corresponds with the character who's linked to the level.
+
+This basic form is then further divided into small segments, often corresponding with differing gravity / data stream zones, creating somewhat enclosed 'puzzle rooms/areas'; usually, making it succesful through one will let the player leave the dangers there behind and focus on a new obstacle.
+
+>Admittedly, it's possible for the player to 'softlock' and thus fail the level by not taking their time and thinking through their move; steps were taken to reduce the risk of this happening but regrettably, it's nigh impossible to fully elimate the potential for such an occurance in its entirety.
+
+>However, this can be seen as failing the level - it's just too hard to implement a mechanic that realises such a failure for the player. They must therefore admit defeat themselves and use the 'Restart' option in the pause menu.
+
 #### Level Progression Beatchart
 
 ![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/de88419b-5c0a-40f9-be7f-121d86b4511c)
 
-### Level I
+#### Level I
 
 The first level introduces Data-chan / the boulders as well as relatively static enemies in form of the rogue antivirus and the firewall, both of which are relatively easy to avoid, and exclusively features puzzling/maneuvering sequences contained to/in specific small areas of the map (and therefor not, potentially, negatively impacting others).
 
 Puzzle solving through and - generally - usage of the 'gravity switch' mechanic is rather limited; the player must only understand it and practice it once or twice so they get to understand the mechanic.
 
-### Level II
+#### Level II
 
 Level II requires the player to think much further ahead than in the first level and uses more gravity switches, which are used in tandem with the newly introduced enemy - the cryptobomb - to create the level's puzzles.
 
 The player must learn how the bombs work, that they can be used to his advantage and how to predict data-flow linked behaviour to a bigger extent than in the previous level.
 
-### Level III
+#### Level III
 
 [Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.][REPLACE IF MALWARE IS SCRAPPED!!!]
 
@@ -239,7 +255,7 @@ After this area, the player is confronted by multiple puzzles, requiring knowled
 
 An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as well which adds more dynamic to the screen that must be worked around by the player.
 
-### Level IV
+#### Level IV
 
 Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
