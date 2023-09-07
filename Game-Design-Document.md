@@ -201,11 +201,13 @@ For example, level _X_ might feature an upward stream in the right lower corner,
 
 ## V.1 General Game State Progression
 
+The player will start the game in the main menu, through which he can access the main game. If he then chooses to - as intended - initially decides to access the main game via the 'Start Game' option, he'll be presented with the game's intro (story) sequence, after which the four levels will follow with first gameplay sequence and then - following a succesful level clear - the linked story sequence.
+
 ## V.2 Gameplay Progression
 
 **_Cyberean_** aims to introduce its mechanics through direct experience rather than special tutorials or something similar.
 Both story and gameplay start out rather tranquil and relaxed and complexity increases until the final level by combining mechanics previously (hopefully) made familiar to the player and introducing one or two new ones each stage.
-The basic rules always stay the same - player movement, enemy behaviour etc.; aimed for complexity must be achieved through level design alone.
+The basic rules always stay the same - player movement, enemy behaviour etc.; further complexity must be achieved through level design.
 
 ### Level I
 
