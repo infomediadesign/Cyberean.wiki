@@ -235,6 +235,10 @@ Each level baring the last introduces a certain mechanic/enemy and tries to teac
 
 >For details s. beat chart and level descriptions below!
 
+Every level spawns the avatar relatively central as to immediately have the player's focus on him as well as give the impression of the avatar being fully engulfed by/immersed in cyberspace; having become part of it instead of give off the impression of slowly entering aforementioned space from a safe and 'external' position.
+
+Potential initial feelings of being overwhelmed are intentional; the player is supposed to first observe his surroundings before deciding on a way forward - although the level will usually present him with a small number of relatively defined options.
+
 #### Level Progression Beatchart
 
 ![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/de88419b-5c0a-40f9-be7f-121d86b4511c)
