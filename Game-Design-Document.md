@@ -351,14 +351,19 @@ Everything outside the actual ongoings of the level will be provided through an 
 
 The audioscape is to be kept relatively minimal as to not a) distract the player and b) take away from the music.
 
-The player/avatar himself will only cause three distinct sounds:
+The player/avatar himself will cause five distinct sounds, all caused by different interactions with the level environment:
 1. a basic tap sound when traversing already cleared tiles.
-2. a [???] sound when clearing and subsequently moving onto hitherto filled tiles.
+2. a similar, but more 'dull' tap sound when clearing and subsequently moving onto hitherto filled tiles.
 3. a bumping sound when trying (and failing) to move onto blocked tiles (/or Data-chans).
+4. a 'metallic pling' when collecting a note.
+5. a clicking noise when walking over/activating with a (gravity) switch tile.
 
-Enemies will be silent unless they _take action_ by a) activating (Malware, Corp Antivirus) or b) triggering their despawn effects (Cryptobombs detonation, Malware dispersion, Corp Antivirus deactivation).
+Enemies will be silent with the exception of the destructive effects they might cause:
 
-Collecting objectives [and activating switches] also comes with a distinct sound.
+* the cryptobomb explosion
+>An appropriate oldschool explosion sound.
+* the Malware dispresion
+>A 'cyber' fading sound; compare e.g. Ganon's magic projectiles in **_Zelda: A Link to the Past_**.
 
 ### VIII.2.2 The Music
 
