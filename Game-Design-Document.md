@@ -89,17 +89,46 @@ Eventually, the group ends up on the platforms of the next metro station and - o
 
 # III Visual Style
 
-**[Киберпанк]** 
+Since Boulderdash was used as a reference point, the desicion to keep a somewhat retro style as an homage was made. 
+As for the sigle tile size, 32x32 seemed like the perfect fit, enabling us to portrait a bit more detail, whilst stil staying true to the "retro" aesthetic.
 
-## III.1 Conceptual
+## III.1 Colour palette 
 
-## III.2 Practical
+In order to somewhat stay true to the retro setting, whilst still conveying a sense of the neon-cyberpunk look required by our setting, the choice was made to include 64 colours.
+Since the setting of choice is a future dystopian version of Sibiria, we chose to put an emphasis on cooler blue shades, which beautifully contrast to ne more neon and warm orangy shades. Overall the palette consists of 16 base colours, plus one lighter and two darker variants each. Moreover, we tried to include a warm, as well as an cool undertone for each colour (if found necessary).
 
-### III.2.1 Colour palette
+## III.2 Tile design
 
-### III.2.2 Tile design
+Since the main game takes place in the cyberspace, as a means of conveying this abstract setting, we mainly took inspiration from PCBs (printable circuit boards). 
+As for the single elements (e.g. "walls") we tried to keep it as "mechanical" looking as possible, trying to mirror a more simplistic "retro" version of chip covers. The retro theme was picked up again whilst designing the removable "covers", taking inspiration in retro consoles clear casing. 
 
-### III.2.3 Character & enemy design
+Story wise, the player dives deeper and deeper into the cyberspace. In order to convey this, we decided to colour code the different levels. Meaning, the further the player progresses, the deeper he ventures into the cyberspace. The first level is how the colours were originally intended; completeing it grants the player to advance to the next level, where some of the PCBs protective coating has worn off; the third level now showing the true colours usually seen in - at least retro - PCBs; the fourth level showing signs of severe corrision, although styalized in green instead of the usual rusty orange tones.
+
+The first level is kept in mostly blue tones, with the "boulder" data-chan being orange in oder to visually stand out more.
+The second level is kept in magenta tones, whilst data-chan is depicted in yellow.
+The third level is mostly green with yellow/golden traces, and grey data-chans.
+The fourth level being mostly black with silver corroded traces, and a corroded data-chan.
+
+Since one of the games main mechanics is making use of the gravity switching system, the different gravity zones have to be somewhat differentiated. The most fitting solution for that are traces, which would furthermore underline the setting in the PCB-looking cyberspace. In order to achieve that, the traces primarily either ron from left to right, up and down, and vice versa, with some small variantions as in 45 degree "bridges" in order to appear less static, plus to better guide the player towards the objectives.
+
+The buttons to indicate which gravity is currently active are distinct in colour, in oder to better convey the current flow and to make them stanmd out from the rest of the environment.
+
+Items are portrayed as notes, keeping them clean and easy to read in regards to their silhuette.
+
+## III.3 UI design
+
+The UI was kept pretty minimalistic, only communicating the most important elements to the player - those being colected notes, which level they are in, and how many lives remain. 
+All elements are seen at all time, the notes filling in once collected, and the hearts losing their fill once lost.
+
+## III.4 Character & enemy design
+
+The characters were kept quite simple, again in homage to the retro style.
+
+Each of them has thier own distictive siluette, using different geometric shapes as a basis (rhombus, rectangle, circle, trapeze, hexagon).
+
+Overall their level of detail is kept quite minimalistic, making them stand out from the environment, whilst not looking out of place at the same time. 
+As a signature band member symbol, each of them wears a distict pair of sunglasses in shape as well as in colour.
+
 
 # IV Mechanics
 
