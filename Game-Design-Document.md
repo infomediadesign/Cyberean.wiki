@@ -260,7 +260,7 @@ It's also intentionally relatively calm and orderly as both a reflection of Igor
 
 ##### **_Run-through_**
 
->Level I can be - roughly - divided into six sectors
+Level I can be - roughly - divided into six sectors
 
 #### Level II
 
@@ -273,15 +273,14 @@ It starts off easy, the puzzles almost solving themselves should the player foll
 
 It also features the first little 'trap' towards the end, adding to the message of 'think ahead before moving'.
 
+>The player must learn how the bombs work, that they can be used to his advantage and how to predict data-flow linked behaviour to a bigger extent than in the previous level.
+
 ##### **_Run-through_**
 
-Level II requires the player to think much further ahead than in the first level and uses more gravity switches, which are used in tandem with the newly introduced enemy - the cryptobomb - to create the level's puzzles.
-
-The player must learn how the bombs work, that they can be used to his advantage and how to predict data-flow linked behaviour to a bigger extent than in the previous level.
 
 #### Level III
 
-tt
+Level III 
 
 ##### **_Run-through_**
 
