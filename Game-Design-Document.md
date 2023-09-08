@@ -249,19 +249,29 @@ Potential initial feelings of being overwhelmed are intentional; the player is s
 
 #### Level I
 
-##### **_Overview_**
+The first level serves mostly as an introduction to the game's central aspects of different gravity zones and the ability to change them to progress.
+Hence it only features simple 'boulder puzzling' and a very limited and easy to read array of enemies.
 
-The first level serves mostly as an introduction to 
+>It introduces the player to the core concepts as well as the 'rogue antivirus' and 'firewall' enemy types. The ability to think ahead and basic evasion skills are required (and equally introduced as such).
+
+Its relative simplicity and openness - the player's presented with relative freedom after the initial 'directive' to move towards one of the notes and a neighbouring switch - also fit a narrative purpose as at this point it's more about the fact the player _is_ playing rather than _how_ (difficult it is for them); the clues presented to him are supposed to be relatively easy to follow as Igor wants him to find him as long as he wishes to do so.
+>The act of playing represents Vasily actually putting in the effort and do _something_ in order to help his old friends instead of rejecting Igor's offer.
+It's also intentionally relatively calm and orderly as both a reflection of Igor's stoic personality and as the player/Vasily are still navigating a relatively safe and calm area of cyberspace.
 
 ##### **_Run-through_**
 
-The first level introduces Data-chan / the boulders as well as relatively static enemies in form of the rogue antivirus and the firewall, both of which are relatively easy to avoid, and exclusively features puzzling/maneuvering sequences contained to/in specific small areas of the map (and therefor not, potentially, negatively impacting others).
-
-Puzzle solving through and - generally - usage of the 'gravity switch' mechanic is rather limited; the player must only understand it and practice it once or twice so they get to understand the mechanic.
+>Level I can be - roughly - divided into six sectors
 
 #### Level II
 
-##### **_Overview_**
+Level II is - basically - one large introduction to the enemy and puzzle solving tool 'cryptomining bomb' / a little fun playground for getting accustomed to them.
+It's the most 'rail-roaded' of all of the levels as it introduces the aspects/functionalities of the cryptobomb one-by-one.
+
+The bombs are also fittingly introduced here as to reflect both Anastasja's more explosive/expressive personality and the increasing dangers of delving deeper into cyberspace.
+
+It starts off easy, the puzzles almost solving themselves should the player follow obvious movement paths. As it continues, however, it requires the player to first _try_ things (handling the bomb) and then apply acquired knowledge about this enemy's properties to solve the first more complex puzzles that _also_ introduce 'resource limitations' as he must make the correct moves and use given ressources correctly as to not run out of them and softlock / fail the level.
+
+It also features the first little 'trap' towards the end, adding to the message of 'think ahead before moving'.
 
 ##### **_Run-through_**
 
@@ -271,7 +281,7 @@ The player must learn how the bombs work, that they can be used to his advantage
 
 #### Level III
 
-##### **_Overview_**
+tt
 
 ##### **_Run-through_**
 
@@ -283,7 +293,7 @@ An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as
 
 #### Level IV
 
-##### **_Overview_**
+tt
 
 ##### **_Run-through_**
 
