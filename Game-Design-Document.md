@@ -129,7 +129,7 @@ The goal of the game(s) lies in moving through a given space, collecting a given
 
 >Broken down the core gameplay loop can be understood as shown below:
 
-![Flow_Chart_Game_Loop](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/f3588cb8-299b-437f-9321-ea6e829366d6)
+![Flow_Chart_Game_Loop](https://github.com/infomediadesign/Cyberean/assets/126559928/cbe69c7a-c0f1-4fb5-8756-832dd3cf58cf)
 
 Every **interaction** is done via an object (e.g. the avatar) moving onto a different object (e.g. the notes) while following the different objects' specific set of rules.
 
@@ -247,7 +247,8 @@ Potential initial feelings of being overwhelmed are intentional; the player is s
 
 #### Level Progression Beatchart
 
-![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/de88419b-5c0a-40f9-be7f-121d86b4511c)
+![Beat_Chart_Levels](https://github.com/infomediadesign/Cyberean/assets/126559928/1ddd82d2-3d76-4ddf-a961-72a96a867dda)
+
 #### Level I
 
 The first level serves mostly as an introduction to the game's central aspects of different gravity zones and the ability to change them to progress.
@@ -399,7 +400,7 @@ After collecting the last note located in the now available section, the last ba
 
 # VI Global States
 
-![Flow_Chart_Game_States](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/daf2a869-df0e-4c04-ab42-37effcdf0d8b)
+![Flow_Chart_Game_States](https://github.com/infomediadesign/Cyberean/assets/126559928/44ce92c8-9bb6-48bd-a595-eaa1b86e93c7)
 
 ### Main Menu
 
