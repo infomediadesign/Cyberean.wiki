@@ -260,7 +260,19 @@ It's also intentionally relatively calm and orderly as both a reflection of Igor
 
 ##### **_Run-through_**
 
-Level I can be - roughly - divided into six sectors
+The game starts the player off right in the middle of the screen, surrounded by walls and data-chans. The data-chans around him are intentionally positioned in a way that they will - once the game starts - fall upwards, immediately introducing the player to the fact that 'gravity' directions will be 'abnormal'. The two data-chan clusters also serve as railroading tools as the left one will block any movement downwards and the right one will open a path towards the upper right corner but still block the path towards the upper left corner, in both of which an objective is located.
+On a side note they will also instantly introduce the **_Boulder Dash_**-like 'sliding' of stacked boulders/data-chans.
+
+The player thus is very likely to try to reach the upper right note first, which is _nearly_ unobstructed contrast to the right narrow corridor leading downwards (this path could be taken, but would require a lot more work in the form of avoiding the data-chans scattered throughout the area);
+only a small firewall patrols the entrance area to the 'first' note.
+
+Moving towards this first objective requires the player to pass over a switch tile, which will therefore be activated and introduce the data flow switching mechanic; changing flow direction will open different paths.
+
+When - after collecting the first note - leaving the area again, the player once more _has to_ pass and thus activate the switch, introducing their re-usability. They, then, can decide, which flow direction will suit their intended clear path best and may choose to re-switch directions again or not.
+
+Assumed they change it for a third time, the next path leads towards the upper left corner/note, where they will encounter the rogue antivirus patrolling his little box - a behaviour clearly readable the whole time - freeing him (which then will expose the rogue's behavioural pattern even clearer as he will now adjust its path according to its rules (s. IV.1.3).
+
+Making their way into the upper left section of the level, the player is very likely to cause one of the data-chans there to fall - this time to the side -, introducing that there are, in fact, multiple different 'gravity/data flow zones' within the same level and that they're further not limited to up-/downwards.
 
 #### Level II
 
