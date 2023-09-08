@@ -262,6 +262,8 @@ It's also intentionally relatively calm and orderly as both a reflection of Igor
 
 ![graybox1](https://github.com/infomediadesign/Cyberean/assets/126559928/640fb2c7-abad-41fe-9807-8fd8d9bd4603)
 
+![graybox_legend](https://github.com/infomediadesign/Cyberean/assets/126559928/77b8259e-35ea-4ed2-bfaf-d344546ee48d)
+
 ##### **_Walk-through_**
 
 >It is important to note that level I is approachable in a small variety of different ways! What's described below is but one of them.
