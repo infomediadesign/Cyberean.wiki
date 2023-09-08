@@ -505,6 +505,10 @@ Our choice of root notes, primarily C and F#, plays a crucial role in reinforcin
 
 While our primary focus is on creating an atmospheric and immersive soundtrack, we also understand the importance of memorable and catchy melodies. These hooks provide players with something to latch onto and can enhance their emotional connection to the game. By crafting distinctive, ear-catching motifs, we aim to leave a lasting impact on players long after they've put down their controllers.
 
+#### Russian Influence:
+
+In the cyberpunk world of Cyberean, our musical composition takes on a unique dimension due to the game's setting in Russia. While embracing the core cyberpunk elements, we also infuse the soundtrack with a subtle Russian vibe, adding layers of cultural richness to the immersive experience. With elements such as accordion-like synth sounds, or the use of modes like the Dorian scale, we infuse the music with a distinct Russian flavor.
+
 #### Music as a Key Gameplay Element:
 
 In Cyberean, music plays a dual role, serving both as an atmospheric backdrop and a central gameplay element. As players collect notes within the game, a unique and innovative concept unfolds: the music dynamically expands, introducing a new level of immersion and interaction. These collected notes aren't mere tokens, they serve as the fundamental building blocks of the in-game soundtrack, transforming players from passive listeners into active contributors to the music's creation. This fusion of gameplay and musical development deepens players' emotional connection to the world of Cyberean.
