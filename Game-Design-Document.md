@@ -260,6 +260,8 @@ Its relative simplicity and openness - the player's presented with relative free
 >The act of playing represents Vasily actually putting in the effort and do _something_ in order to help his old friends instead of rejecting Igor's offer.
 It's also intentionally relatively calm and orderly as both a reflection of Igor's stoic personality and as the player/Vasily are still navigating a relatively safe and calm area of the cyberspace.
 
+![graybox1](https://github.com/infomediadesign/Cyberean/assets/126559928/640fb2c7-abad-41fe-9807-8fd8d9bd4603)
+
 ##### **_Walk-through_**
 
 >It is important to note that level I is approachable in a small variety of different ways! What's described below is but one of them.
@@ -305,6 +307,8 @@ It also features the first little 'trap' towards the end, adding to the message 
 
 >The player must learn how the bombs work, that they can be used to his advantage and how to predict data-flow linked behaviour to a bigger extent than in the previous level.
 
+![graybox2](https://github.com/infomediadesign/Cyberean/assets/126559928/d807b0da-92b9-492d-a43a-ec383bf2ed1c)
+
 ##### **_Walk-through_**
 
 The player once again starts boxed in, the only path open to him being towards the upper right. Equally similar is the feature of objects instantly moving at level start, establishing or at least teasing certain object's properties, in this case the bombs'. Towards the upper right corner, there are three bombs flowing upwards; two will only move one tile, giving off the bombs' warning animation, the third one (in the middle) falling for 3 tiles, causing it to explode which in turn causes the two neighbouring bombs to explode as well. Should the player catch it, he'll be instantly informed about 3 different properties of the cryptobombs: 1) they explode when falling a certain distance; 2) they won't explode if falling only 1 tile; 3) the explosion covers a 3x3 area, sets off other bombs in the area and destroys other objects.
@@ -340,6 +344,8 @@ The data highway is also potentially useful as it can remove any data-chans that
 
 >The player will have to learn how malware behaves and refresh his memory of data-chan movesets etc.
 
+![graybox3](https://github.com/infomediadesign/Cyberean/assets/126559928/5cdae922-3b53-4647-a212-fa65b35948ad)
+
 ##### **_Walk-through_**
 
 >It is important to note that level III is approachable in a variety of different ways!
@@ -373,6 +379,8 @@ It's more akin to level II since it's once again more a of 'chain' of puzzles ra
 Its design is supposed to be menacing and intentionally overwhelming as well as chaotic, forcing the player to really overthink their decisionmaking and how to best approach obstacles; feelings enhanced by the relatively narrow and 'zig-zagged' spaces; in level IV, the player/Vasily truly has reached dangerous depths of cyberspace.
 
 >All previous dangers reappear and the player must apply all gathered game knowledge to safely pass through it all.
+
+![graybox4](https://github.com/infomediadesign/Cyberean/assets/126559928/8dbed359-b89c-4d75-986e-290cc41b6dd9)
 
 ##### **_Walk-through_**
 
