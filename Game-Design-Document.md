@@ -1,3 +1,5 @@
+![logo_full](https://github.com/infomediadesign/Cyberean/assets/126559928/f4505343-94da-48f0-a9af-3d4766c1f53c)
+
 ## Vision Statement
 
 **_Cyberean_** aims to be a short - hopefully fun - pixel art puzzle game modelled after and expanding on the classic _Boulder Dash_ (1984). 
