@@ -280,6 +280,8 @@ Potential initial feelings of being overwhelmed are intentional; the player is s
 
 #### Level I
 
+[level_1.pdf](https://github.com/infomediadesign/Cyberean/files/12563906/level_1.pdf)
+
 The first level serves mostly as an introduction to the game's central aspects of different gravity zones and the ability to change them to progress.
 Hence it only features simple 'boulder puzzling' and a very limited and easy to read array of enemies.
 
@@ -327,6 +329,8 @@ There shouldn't be noteworthy roadblocks while attempting to reach this final lo
 
 #### Level II
 
+[level_2.pdf](https://github.com/infomediadesign/Cyberean/files/12563907/level_2.pdf)
+
 Level II is - basically - one large introduction to the enemy and puzzle solving tool 'cryptomining bomb' / a little fun playground for getting accustomed to them.
 It's the most 'rail-roaded' of all the levels as it introduces the aspects/uses of the cryptobomb one-by-one.
 
@@ -367,6 +371,8 @@ Should he not succumb to the bombs they can collect the note undisturbed and the
 
 #### Level III
 
+[level_3.pdf](https://github.com/infomediadesign/Cyberean/files/12563908/level_3.pdf)
+
 Level III's main feature is the last enemy type: the Malware. Besides having this highly volatile foe in it, level III approaches things more relaxed and refocuses on a more classic **_Boulder Dash_** experience aka navigating around boulders/data-chans.
 
 What makes level III unique is the 'data highway' (s. also IV.1.3) running right through the middle of it, endlessly re- and despawning data-chans, adding an element of continuous activity to the otherwise more sterile appearing level. It could be interpreted as the still smoldering rebellious side of Alexey, burried within his more conformist lifestyle while at the same - maybe - reminding the beholder of the neverending anonymous 'sameness' of ongoings in a cyberpunk dystopia. Well, with a little fantasy that is. :^)
@@ -402,6 +408,8 @@ Therefore, the player must first navigate towards the upper right, before turnin
 >The bomb chain explosion damaging the malware will also establish the bomb as not only a danger to the player but also the enemies.
 
 #### Level IV
+
+[level_4.pdf](https://github.com/infomediadesign/Cyberean/files/12563910/level_4.pdf)
 
 Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, demanding that the player uses their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
