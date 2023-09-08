@@ -286,6 +286,10 @@ An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as
 
 Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
+## V.3 Notes regarding the dramaturgy
+
+[IT'S FLAT AND IT'S SUPPOSED TO BE, YOU BETTER BELIEVE IT]
+
 # VI Global States
 
 ![Flow_Chart_Game_States](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/daf2a869-df0e-4c04-ab42-37effcdf0d8b)
