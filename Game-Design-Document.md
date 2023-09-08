@@ -448,9 +448,11 @@ Our approach to sound design revolves around subtlety and nuance. The soundscape
 For the sounds in the Main Menu, we've taken direct elements from the main menu music track and raised them by two octaves for enhanced clarity. By extracting these sounds directly from the song itself, we've seamlessly integrated them with the music. This not only enhances the auditory experience but also ensures that the sounds harmonize seamlessly with the music, creating a cohesive and immersive atmosphere from the very moment you enter the game. Furthermore, as you navigate the main menu, the sounds dynamically shift between the left and right sides of your headphones or speakers depending on the key you press. This spatial audio design adds an extra layer of interactivity, allowing you to engage with the soundscape as you explore the menu options.
 
 Main menu controlling sound:
+
 https://tinyurl.com/24pknll8
 
 Main menu confirm sound:
+
 https://tinyurl.com/2xo3ufe4
 
 
