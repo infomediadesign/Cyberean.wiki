@@ -423,17 +423,35 @@ The audioscape is to be kept relatively minimal as to not a) distract the player
 
 The player/avatar himself will cause five distinct sounds, all caused by different interactions with the level environment:
 1. a basic tap sound when traversing already cleared tiles.
+
+https://tinyurl.com/23g75klz
+
 2. a similar, but more 'dull' tap sound when clearing and subsequently moving onto hitherto filled tiles.
+
+https://tinyurl.com/27fhzs32
+
 3. a bumping sound when trying (and failing) to move onto blocked tiles (/or Data-chans).
+
+https://tinyurl.com/2dx2hohh
+
 4. a 'metallic pling' when collecting a note.
+
+https://tinyurl.com/2482y2sd
+
 5. a clicking noise when walking over/activating with a (gravity) switch tile.
+
+https://tinyurl.com/249ebfen
+
 
 Enemies will be silent with the exception of the destructive effects they might cause:
 
 * the cryptobomb explosion
 >An appropriate oldschool explosion sound.
+https://tinyurl.com/24ma6j4p
+
 * the Malware dispersion
 >A 'cyber' fading sound; compare e.g. Ganon's magic projectiles in **_Zelda: A Link to the Past_**.
+https://tinyurl.com/2aloav8z
 
 ### VIII.2.2 The Music
 
@@ -441,7 +459,7 @@ The music will be composed in the DAW "Jummbox". The DAW has a built-in Chiptune
 
 #### Main Menu/Theme Song
 
-https://tinyurl.com/2p5x6c5t
+https://tinyurl.com/2kzx44uu
 
 #### Level I
 
@@ -449,15 +467,23 @@ https://tinyurl.com/28b7jl6a
 
 #### Level II
 
-https://tinyurl.com/2gth7l9f
+https://tinyurl.com/22k2ws7v
 
 #### Level III
-(Konzept)
-https://tinyurl.com/2nnk9fny
+
+https://tinyurl.com/2lat88o6
 
 #### Level IV
 
+https://tinyurl.com/2z3bnsxn
+
 #### Song for story sections / dialogue screens
+
+https://tinyurl.com/2m4km2me
+
+#### Credits Song
+
+https://tinyurl.com/29244jmu
 
 
 # IX Technicalities
