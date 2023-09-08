@@ -625,29 +625,219 @@ https://tinyurl.com/2m4km2me
 
 https://tinyurl.com/29244jmu
 
-# IX Technicalities
 
-## IX.1 Specs
+# IX Code Style Guide
 
-## IX.2 Target Systems
+## Introduction
 
-## IX.3 Coding Style-guide
+This document outlines the coding standards and style guidelines of our project (c++). Following these guidelines will ensure code consistency, readability, and maintainability.
 
-### IX.3.1 Code Language
+## Table of Contents
 
-The coding language of choice for Cyberean has been C++, for multiple reasons. 
+1. [Naming Conventions](#naming-conventions)
+2. [Code Formatting](#code-formatting)
+3. [Comments](#comments)
+4. [Indentation and Whitespace](#indentation-and-whitespace)
+5. [Language Features](#language-features)
+6. [Error Handling](#error-handling)
+7. [File Organization](#file-organization)
+8. [Documentation](#documentation)
+9. [Miscellaneous](#miscellaneous)
 
-### IX.3.2 Coding Style Guide
+## IX.1 Naming Conventions
 
-In order to guarantee consistency, the programming team has decided on a coherent naming convention, this being, e.g. mainMenu, canMoveTo, and so on. 
+### IX.1.1 Variables and Functions
 
-### IX.3.3 Coding Structure
+- Use descriptive, meaningful names. (e.g., playerDeathAnim)
+- Use camelCase for variables and functions.
+- Avoid single-letter variable names except for loop counters.
+- Bool variables should be descriptive and coherent with "!" (e.g,!isAlive) avoid confusing bool names.
 
-The game was stripped to its bare necessities, meaning analyzing the different game-states and breaking them down even further. A main menu class was born, which the programmers could then use as an inspiration for the e.g. pause screen. Same for the player and the enemy classes. It was at this stage, that the logic of how the different elements interact with each other was thought of and implemented, e.g. collision, and what should collide with what. 
+```cpp
+function example() {
+  std::cout << "notice the blank line before this function?";
+}
+```
 
-### IX.3.4 The Marriage of Code and Art
+### IX.1.2 Classes and Structs
 
-Since Cyberean is a pixel, tile based game, the game art is implemented by creating a .json format of the different layers, which would then be sacked on top of each other and "drawn" on the screen. This granted us the opportunity to, for example, create a collision layer, which we could then apply the logic to in order to actually be a boundary for the player character and the different enemy types.   
+- Use PascalCase for class and struct names.
+- Use nouns or noun phrases for class names (e.g., `Player`, `GameOverScreen`).
+
+```cpp
+class Enemy {
+    // Class members
+};
+```
+
+### IX.1.3 Constants
+
+- Use 'kCamelCase' for constants, and make them descriptive.
+
+```cpp
+const int kEnemyMovementSpeed = 20;
+```
+
+## IX.2 Code Formatting
+
+- Use a consistent indentation style of 4 spaces.
+- Put opening braces on the same line as the function or class declaration.
+- Use a space between binary operators for improved readability.
+
+```cpp
+if (condition) {
+    // Code here
+} else {
+    // Code here
+}
+
+for (int i = 0; i < ; ++i) {
+    // Code here
+}
+```
+
+## IX.3 Comments
+
+- Use comments to explain complex or non-intuitive code.
+
+- Write clear and concise comments with proper grammar and spelling.
+
+```cpp
+// Get the gravity value in a certain position
+int gravityVal = getGravityVal(x, y);
+
+// Loop through the enemies and check for collisions
+for (Enemy& enemy : enemies) {
+    // Collision detection logic
+}
+```
+
+## IX.4 Indentation and Whitespace
+
+- Use 4 spaces for indentation, not tabs.
+
+- Avoid trailing whitespace at the end of lines.
+
+## IX.5 Language Features
+
+- Use C++11 or later features when appropriate for improved code quality and readability.
+  Such features include: "Ctrl + Alt + L" which automatically formats the lines of code in a file according to the set code style guide.
+
+## IX.6 Error Handling
+
+- Handle errors gracefully.
+
+- When needed, log errors for further debugging.
+
+## IX.7 File Organization
+
+- Organize your files logically, separating headers and source files.
+
+- Use a consistent naming convention for header files (e.g., .h or .hpp) and source files (.cpp).
+
+- Function declaration in the header files should be in the same order as the definition in the source file.
+
+## IX.8 Documentation
+
+- Provide an overview of the changes made to the code in each commit in github.
+
+- When needed provide a @brief overview and usage examples of a function/class.
+
+## IX.9 Miscellaneous
+
+- Consistency is most important.
+
+- Regularly review and refactor your code to maintain readability and performance.  
+
+## IX.10 Game Technicalities
+
+### Default aspect ratio
+
+4:3.
+
+#### Fixed aspect ratio
+
+Yes.
+
+### Rendering screen size
+
+#### Game will be full screen or window by default
+
+windowed.
+
+#### User can change between full screen or window mode
+
+Yes - by clicking Alt + Enter.
+
+#### If window mode is supported...
+
+Users can resize the window?
+
+Yes, content will change this way:
+
+The content of the game will be redrawn to maintain the aspect ratio of 4:3.
+
+#### Default rendering output size
+
+960p (1280 x 960)
+
+#### Aspect ratio to screen adjustment
+
+Pillarboxing (reversed letterboxing).
+
+Windowboxing.
+
+Scale proportionally.
+
+#### Fixed screen size
+
+No.
+
+#### 2D/2.5D/3D
+
+2D.
+
+#### Game levels
+
+One screener.
+
+### Background and Parallax scrolling
+
+#### Background
+
+Layered.
+
+#### parallax scrolling
+
+None.
+
+### Game tiles
+
+Square.
+
+#### Perspective
+
+Top down - angle (e.g) 90 degrees.
+
+#### Tile size:
+
+32 x 32
+
+#### Tiles will be stored
+
+In individual files (Level 1-4) as tile sets.
+
+#### Layers:
+
+Number of layers: 11.
+
+#### Tilemap format
+
+Tiled. (e.g) Tmj.
+
+#### Playable character to canvas ratio
+
+The player's sprite is 32 x 32 pixels, about 0.0833% of the screen.
 
 # X Design-Dystopian Scrapyard
 
