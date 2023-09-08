@@ -44,6 +44,10 @@ The game begins as the protagonist Vasily opens up his mails folder to find that
 Igor wants to both inform/warn his friend because he knows Vasily always was a little lightheaded and naive and because he thinks they shouldn't accept this fate.
 He leaves Vasily with a hint as to how to track him down via the rundown Siberean cyberspace and Vasily decides to follow it.
 
+![vasily600](https://github.com/infomediadesign/Cyberean/assets/126559928/536c203b-0f19-4d25-88e9-05230b1727a5)
+
+![avatar_bopping_glasses_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/0c1be8dc-d063-463f-a4d9-d58573272561)
+
 ***
 
 After succesfully clearing the first level, Vasily gets to meet Igor near a former music venue they used to perform at and they catch up on things, although many things don't need discussing as both basically know how things are and came to be so bad. They express regret in letting the band split up and Igor admits he at least stayed in touch with the others and has leads as to where/how to find them.
@@ -218,6 +222,8 @@ Level 3 features data highways, where Data-chan clusters will respawn at the edg
 
 Firewalls (1xn; 1<n<5) occupy a line of tiles of a certain length and move consistently back and forth on pre-defined paths, killing the avatar should it get hit by it. Firewalls of different size feature different speeds; longer firewalls will move slower, shorter ones faster, the median firewall (with a length of 3) moving the same speed as the player avatar.
 
+![firewall_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/63f56baa-de7e-49bb-92c7-607c7a5864cf)
+
 > [DIFFERENT MOVEMENT SPEEDS HERE]
 
 Firewalls aren't affected by the usual movement constraints; e.g. they can move across 'blocked'/wall tiles without any problem and can theoretically operate out of (level) bounds.
@@ -230,11 +236,19 @@ If the bomb falls only 1 tile, it will play a short animation, indicating its vo
 
 >They are not only obstacles but also an important puzzle tool!
 
+![cryptobomb_explosion_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/ddd9425d-46f8-449e-bbfa-b1307966d4fa)
+
 #### Malware
 
 Malware (1x3) lies dormant until a player sets them free as in clears a path to them. Once that's given, the Malware will chase snake-like (meaning: it will 'stay in shape', s. also the classic game **_Snake_**) after the avatar for 1.5s **[AT GIVEN SPEED?]** until it dissipates, spreading rapidly in a random zig-zag course for 3 tiles, ignoring collision and potentially setting off bombs. Any contact - with either the Malware or its dissipating particles - will kill the avatar.
 
 >While the Malware in its "solid snake" form will have to follow established movement rules (the same as the avatar's), its dissipating shadow does not and may move diagonally and ignore potential collision, albeit still setting off cryptobombs!
+
+![malware_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/37c91560-36cd-49c8-a90d-341e57d2bf8d)
+
+![malware_detonation_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/51eb46dd-2ef4-464b-9a50-ae39591f5c72)
+
+![malware_death_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/fbec981d-8850-48f5-8afd-178618b5b6df)
 
 #### Rogue Antivirus
 
@@ -243,6 +257,8 @@ The Rogue Antivirus (1x1) patrols the level (counterclockwise) along the borders
 >It does not feature any special interactions with other enemies/obstacles. Malware gets treated as occupied space.
 
 >It has the added ability to redirect itself to a wall should it - for whatever reason - get lost in open space (or sth. similar).
+
+![rogue_eyes_move_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/131e100a-1e69-4cce-b1fe-a95dce8616c1)
 
 ## IV.2 Unique / new mechanics
 
@@ -565,6 +581,12 @@ The game over screen consists of a simple black background on which the individu
 'Quit to Main' lets the player return to the main menu.
 
 'Quit Game' closes the application.
+
+![avatar_ash_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/8168930c-0977-498e-b978-1e6daecb016a)
+
+![avatar_purple-grid_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/46301e45-01d2-423d-a220-2aa3bca413e7)
+
+![avatar_suck_anim](https://github.com/infomediadesign/Cyberean/assets/126559928/654dbe89-5598-4b78-8e0d-b80b211b1eae)
 
 # VII Controls
 
