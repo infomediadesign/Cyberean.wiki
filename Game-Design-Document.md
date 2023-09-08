@@ -246,7 +246,6 @@ Potential initial feelings of being overwhelmed are intentional; the player is s
 #### Level Progression Beatchart
 
 ![Beat_Chart_Levels](https://github.com/infomediadesign/Projektarbeit-II_Gruppe-8_Cyberean/assets/126559928/de88419b-5c0a-40f9-be7f-121d86b4511c)
-
 #### Level I
 
 The first level serves mostly as an introduction to the game's central aspects of different gravity zones and the ability to change them to progress.
@@ -256,9 +255,11 @@ Hence it only features simple 'boulder puzzling' and a very limited and easy to 
 
 Its relative simplicity and openness - the player's presented with relative freedom after the initial 'directive' to move towards one of the notes and a neighbouring switch - also fit a narrative purpose as at this point it's more about the fact the player _is_ playing rather than _how_ (difficult it is for them); the clues presented to him are supposed to be relatively easy to follow as Igor wants him to find him as long as he wishes to do so.
 >The act of playing represents Vasily actually putting in the effort and do _something_ in order to help his old friends instead of rejecting Igor's offer.
-It's also intentionally relatively calm and orderly as both a reflection of Igor's stoic personality and as the player/Vasily are still navigating a relatively safe and calm area of cyberspace.
+It's also intentionally relatively calm and orderly as both a reflection of Igor's stoic personality and as the player/Vasily are still navigating a relatively safe and calm area of the cyberspace.
 
-##### **_Run-through_**
+##### **_Walk-through_**
+
+>It is important to note that level I is approachable in a small variety of different ways! What's described below is but one of them.
 
 The game starts the player off right in the middle of the screen, surrounded by walls and data-chans. The data-chans around him are intentionally positioned in a way that they will - once the game starts - fall upwards, immediately introducing the player to the fact that 'gravity' directions will be 'abnormal'. The two data-chan clusters also serve as railroading tools as the left one will block any movement downwards and the right one will open a path towards the upper right corner but still block the path towards the upper left corner, in both of which an objective is located.
 On a side note they will also instantly introduce the **_Boulder Dash_**-like 'sliding' of stacked boulders/data-chans.
@@ -270,49 +271,129 @@ Moving towards this first objective requires the player to pass over a switch ti
 
 When - after collecting the first note - leaving the area again, the player once more _has to_ pass and thus activate the switch, introducing their re-usability. They, then, can decide, which flow direction will suit their intended clear path best and may choose to re-switch directions again or not.
 
-Assumed they change it for a third time, the next path leads towards the upper left corner/note, where they will encounter the rogue antivirus patrolling his little box - a behaviour clearly readable the whole time - freeing him (which then will expose the rogue's behavioural pattern even clearer as he will now adjust its path according to its rules (s. IV.1.3).
+Assuming they change it for a third time, the next path leads towards the upper left corner/note, where they will encounter the rogue antivirus patrolling his little box - a behaviour clearly readable the whole time - freeing him (which then will expose the rogue's behavioural pattern even clearer as he will now adjust its path according to its rules (s. IV.1.3).
 
 Making their way into the upper left section of the level, the player is very likely to cause one of the data-chans there to fall - this time to the side -, introducing that there are, in fact, multiple different 'gravity/data flow zones' within the same level and that they're further not limited to up-/downwards.
+
+Following the collection of the second note and after making their way back to the section entrance, the most obvious course of action is to make one's way down the left narrow corridor into the bottom left corner, where one _can_ engage and experiment with the loosely clustered data-chans there.
+
+Otherwise, the path towards the 'third' note remains nigh unobstructed. Clearing the path, however, will also free another rogue, who - especially in combination with the already roaming first one - will add some difficulty to the remaining pathing.
+
+There's also another flow switch in the corridor, which is mostly useful should another clear path have been selected by the player earlier, but can also be used now to manipulate the mid-section to the player's liking without them having to resort to significant backtracking (to the upper switch).
+
+The player can then move on towards the last remaining note in the bottom right corner; this last section introducing the fact that there can be two different zones flowing in opposite directions at the same time. It's also _supposed to be_ the first section requiring some more thoughtful pathing.
+
+Once the last note is collected, Igor will appear near the level center in a position mirrored to the player's own spawn. This position has been marked as a special tile the whole time but remained empty until now, establishing tiles marked in this manner as the character spawns and thus the final locations to reach within a level.
+
+There shouldn't be noteworthy roadblocks while attempting to reach this final location.
+
+>There also exist four firewalls of two different sizes. They add some tension to areas the player's not supposed to spend too much time in (e.g. the upper right firewall adds to the unattractiveness of the area the player would need to traverse in order to 'skip' the note intended to be collected first) and threaten to harm them when nearing the note's hiding places.
 
 #### Level II
 
 Level II is - basically - one large introduction to the enemy and puzzle solving tool 'cryptomining bomb' / a little fun playground for getting accustomed to them.
-It's the most 'rail-roaded' of all of the levels as it introduces the aspects/functionalities of the cryptobomb one-by-one.
+It's the most 'rail-roaded' of all the levels as it introduces the aspects/uses of the cryptobomb one-by-one.
 
 The bombs are also fittingly introduced here as to reflect both Anastasja's more explosive/expressive personality and the increasing dangers of delving deeper into cyberspace.
 
-It starts off easy, the puzzles almost solving themselves should the player follow obvious movement paths. As it continues, however, it requires the player to first _try_ things (handling the bomb) and then apply acquired knowledge about this enemy's properties to solve the first more complex puzzles that _also_ introduce 'resource limitations' as he must make the correct moves and use given ressources correctly as to not run out of them and softlock / fail the level.
+It starts off easy, the puzzles almost solving themselves should the player follow obvious movement paths. As it continues, however, it requires the player to first _try_ things (handling the bomb) and then apply acquired knowledge about this enemy's properties to solve the first more complex puzzles that _also_ introduce 'resource limitations' as he must make the correct moves and use given tools correctly as to not run out of them and softlock / fail the level.
 
-It also features the first little 'trap' towards the end, adding to the message of 'think ahead before moving'.
+It also features the first little 'trap' towards the end, adding to the message of 'think ahead before making your move'.
 
 >The player must learn how the bombs work, that they can be used to his advantage and how to predict data-flow linked behaviour to a bigger extent than in the previous level.
 
-##### **_Run-through_**
+##### **_Walk-through_**
 
+The player once again starts boxed in, the only path open to him being towards the upper right. Equally similar is the feature of objects instantly moving at level start, establishing or at least teasing certain object's properties, in this case the bombs'. Towards the upper right corner, there are three bombs flowing upwards; two will only move one tile, giving off the bombs' warning animation, the third one (in the middle) falling for 3 tiles, causing it to explode which in turn causes the two neighbouring bombs to explode as well. Should the player catch it, he'll be instantly informed about 3 different properties of the cryptobombs: 1) they explode when falling a certain distance; 2) they won't explode if falling only 1 tile; 3) the explosion covers a 3x3 area, sets off other bombs in the area and destroys other objects.
+
+>Even when not catching all of the details, the bomb chain explosion should at least further draw the player's attention towards the upper right and thus in the right direction to move.
+
+On route to the first note, the player will encounter a switch and will be highly likely to pass and thus activate it, which will cause the gravity in the sector to flip, sending multiple bombs downwards. One of them (right in the middle of the right downward corridor) will - in that case - fall multiple tiles and hit the boulder structure blocking the entrance to the second note's location.
+
+>This is also likely to encourage using the other switches in the level as it is made apparent that they're intended to be used in order to continue onward.
+
+>Should that fail, there are at least two other options, opportunities to clear that road block.
+
+When collecting the second note, the player can - and likely will - activate the second switch, which will cause the data-chans of the bottom corridor to move towards the left end, blocking the path while at the same time drawing the player's attention to them. They're the next obstacle to be cleared and now the player can think about how to approach them. Two bombs are placed in the bottom corridor, but are inhibited from falling onto the barricade by covered tiles.
+This way the player is relatively obviously led to the solution; being that he must clear the covered tiles and thus enable the bombs to follow the (now switched) flow direction and destroy the obstruction.
+
+After making their way over, the player encounters 3 bombs stacked on top of each other, establishing that they're not bound to the 'sliding' data-chans experience when stacking and obviously blocking their way towards the third note, lying just beyond them.
+
+The player must, at this point, realise that the only way forward is through the line of bombs and will - even the decisions eventually stems from running out of other options/frustration - try to move them out of the way, an endeavour which they will succeed in as bombs are shovable. 
+
+To clear the barricade at the end of the left corridor (consisting of bombs and data-chans combined) the player must now use his acquired knowledge regarding bomb properties to (hopefully) first switch flow directions in the current sector, then clear the tile next to the sole bomb resting in the corridor and finally shove it to the left so it can fall towards described barricade, which will cause the path to clear up.
+
+The path will clear up in a way that seems to want the player to activate the last switch in the left upper section before collecting the last note. However, mindlessly activating that switch will cause the 8-bomb cluster to the left to fall towards the player with a high probability of killing the avatar.
+Should the player succumb to this little trap, the now switched flow direction will at least allow them to move through the hitherto impassable data-chan cluster dividing the upper left from the upper middle section without having to walk through the whole level again just to reach the last note.
+Should he not succumb to the bombs they can collect the note undisturbed and then clear the aforementioned data-chan cluster and return to the middle - where yet another band member has popped up - in order to complete the level.
 
 #### Level III
 
-Level III 
+Level III's main feature is the last enemy type: the Malware. Besides having this highly volatile foe in it, level III approaches things more relaxed and refocuses on a more classic **_Boulder Dash_** experience aka navigating around boulders/data-chans.
 
-##### **_Run-through_**
+What makes level III unique is the 'data highway' (s. also IV.1.3) running right through the middle of it, endlessly re- and despawning data-chans, adding an element of continuous activity to the otherwise more sterile appearing level. It could be interpreted as the still smoldering rebellious side of Alexey, burried within his more conformist lifestyle while at the same - maybe - reminding the beholder of the neverending anonymous 'sameness' of ongoings in a cyberpunk dystopia. Well, with a little fantasy that is. :^)
 
-Level III introduces the most aggressive enemy type, the Malware, which is first 'experienced' by the player in an environment that will keep them safe while still being able to learn the simple aggression behaviour.
+The data highway is also potentially useful as it can remove any data-chans that might end up falling on it from the top and bottom level sections and thus removing them from the equation, preventing any unwanted clusters in the level's centre.
 
-After this area, the player is confronted by multiple puzzles, requiring knowledge acquired by playing through the previous game segments, albeit in a relatively clearly communicated and laid out manner.
+>The player will have to learn how malware behaves and refresh his memory of data-chan movesets etc.
 
-An additional 'gimmick' in the form of data streams (s. IV.1.3) is introduced as well which adds more dynamic to the screen that must be worked around by the player.
+##### **_Walk-through_**
+
+>It is important to note that level III is approachable in a variety of different ways!
+
+The player - as always - spawns relatively central on the screen, the 'first' note taunting him from right behind a wall left of him. However, it's not initially reachable and the path to it must be cleared by either using the bombs in the lower left corner or by switching the data flow direction of that section by activating the switch in the lower right section.
+
+Both of these approaches feature one of the remaining three notes, the one in the lower left - near the bombs - being the one the level layout is clearly leading the player towards (a sort of path of already cleared tiles more or less directly leads to it).
+
+The path towards the one in the lower right section is obstructed by a cluster of data-chans, that will disperse should the player activate the switch right next to said note.
+
+The player is thus supposed to first collect the note in the lower left section, then either use the bombs to reach the note next to the player spawn point or first move right, collect the note in the bottom right section and then activate the switch, both clearing the more direct way back upwards and clearing the way to the first note.
+
+The upper section of the level is supposed to be approached later, being blocked off by a wall of covered tiles, but can of course also be completed first.
+
+Once said wall is breached, the central malware will activate and start rushing towards the player, but will never harm him unless the player actively continues moving towards it. It should establish that the malware will activate once a direct path to the player is available and will self-destruct in a volatile random manner after a short moment of rushing towards the avatar.
+
+>The other malwares are avoidable, but now the player also has the knowledge he'd need to avoid dying to them.
+
+The more direct path towards the note located in the upper left corner is obstructed by a multitude of enemies as well being entirely clogged due to the bomb & data-chan constellation near the narrow point.
+
+Therefore, the player must first navigate towards the upper right, before turning left, making their way through the corridor there before being able to collect the last note, summoning Alexey in the middle and having the option to activate the upper switch, which would not only enable the player to clear the bomb/data-chan roadblock mentioned earlier but also lead to a bomb chain reaction, damaging the malware lurking there, ridding the passage of almost any danger.
+
+>The bomb chain explosion damaging the malware will also establish the bomb as not only a danger to the player but also the enemies.
 
 #### Level IV
 
-tt
+Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, demanding that the player uses their hitherto gained knowledge and skills of the game environment to their best capabilities.
 
-##### **_Run-through_**
+It's more akin to level II since it's once again more a of 'chain' of puzzles rather than being approachable in a multitude of ways.
 
-Level IV doesn't introduce new mechanics but instead combines all previous challenges in a more chaotic way, challenging the player to use their hitherto gained knowledge and skills of the game environment to their best capabilities.
+Its design is supposed to be menacing and intentionally overwhelming as well as chaotic, forcing the player to really overthink their decisionmaking and how to best approach obstacles; feelings enhanced by the relatively narrow and 'zig-zagged' spaces; in level IV, the player/Vasily truly has reached dangerous depths of cyberspace.
 
-## V.3 Notes regarding the dramaturgy
+>All previous dangers reappear and the player must apply all gathered game knowledge to safely pass through it all.
 
-[IT'S FLAT AND IT'S SUPPOSED TO BE, YOU BETTER BELIEVE IT]
+##### **_Walk-through_**
+
+The player starts cornered in the middle of the map, their only way out being to the right, where both a firewall and a small data-chan cluster will need to be handled in order to advance. 
+
+They'll then have to advance towards the 'first' note in the small right appendix, whose data-chans can pose a threat if not taken seriously. Collecting the first note shouldn't be too much of an issue, though.
+
+The exit of the bottom right section is blocked by multiple data-chans - but there's some sort of path between them and a small number of bombs near the bottom right corner and a flow direction switch, which should draw the player's attention. The right moves here are not obvious and the sequence requires some thinking as not to set off the bombs in the wrong places, potentially making progressing impossible and warranting a restart; but it is possible - well, and necessary - to shove one of the bombs onto the undermost row while having the data flow redirected towards the left. This will cause the bomb to fall onto the stacked data-chans and detonate, clearing the path.
+
+It's then possible to advance to the mid-bottom section and - while avoiding the firewall there - clear the data-chans in a way that won't obstruct the next narrow point and make the way to the second note residing there.
+
+The then accessable bottom left section features relatively open spaces but activating the switch there - which is necessary in order to continue down the diagonal middle path - whilst not paying attention to the surroundings can pose a serious danger to the player. There's also a rogue patroling the area, increasing the risk of falling victim to a thoughtless move.
+
+The left small annex is home to the third note and thus next en route. Some thoughtful clearing of tiles is required to reach it safely and not wall oneself in.
+
+>Although in some cases, the bomb located within the annex can be used to clear the way again!
+
+Should the flow direction in the central section be right, the diagonal path is open - but at its end lies another yet indestructable roadblock, the final barricade.
+
+To clear it, the player must realise the use for the switch located in the secluded section where the malware keeps watch. Succesfully reaching and activating said switch will not only change flow direction in that zone from upwards to downwards but also cause the opposite effect in the uppermost, final section. This change in flow direction will cause the bombs located close to the data-chan-cluster to chain-explode and thus open the player's way to finish line.
+
+>That there's a until now not seen connection between a switch and a different data flow zone is hinted at by some of the traces (s. IV.2) apparently going _through_ section-dividing walls!
+
+After collecting the last note located in the now available section, the last band member will appear - this time close to the player's current position as to not force the player to backtrack the whole level (which also might be rendered impossible depending on how the player handled other data-chans/obstacles).
 
 # VI Global States
 
