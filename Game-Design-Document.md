@@ -134,6 +134,7 @@ Every **interaction** is done via an object (e.g. the avatar) moving onto a diff
 Both _Boulder Dash_ and **_Cyberean_** feature a variety of obstacles - some of which can/must be used to the player's advantage - but they will get talked about in appropriate detail in section IV.1.2.
 
 Should the player succumb to one of the more dangerous obstacles, they will loose 1 out of 3 lifes; resetting them to the spawn of the level they're currently in.
+>Trapping themselves in obstacles (leaving no possible movement options) will also cause the game to deduct a life from the player's pool and reset him.
 They will enter a state of invulnerabilty (marked by the avatar having lower opacity) until the player enters another (any) input.
 
 Clearing a level will award 1 life to the player (should they have less than the initial/max 3 of course).
@@ -249,6 +250,8 @@ Potential initial feelings of being overwhelmed are intentional; the player is s
 #### Level I
 
 ##### **_Overview_**
+
+The first level serves mostly as an introduction to 
 
 ##### **_Run-through_**
 
