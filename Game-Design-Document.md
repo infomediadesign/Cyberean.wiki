@@ -115,15 +115,19 @@ As for the single elements (e.g. "walls") we tried to keep it as "mechanical" lo
 Story wise, the player dives deeper and deeper into the cyberspace. In order to convey this, we decided to colour code the different levels. Meaning, the further the player progresses, the deeper he ventures into the cyberspace. The first level is how the colours were originally intended; completeing it grants the player to advance to the next level, where some of the PCBs protective coating has worn off; the third level now showing the true colours usually seen in - at least retro - PCBs; the fourth level showing signs of severe corrision, although styalized in green instead of the usual rusty orange tones.
 
 The first level is kept in mostly blue tones, with the "boulder" data-chan being orange in oder to visually stand out more.
+
 ![blue_tileset_level_1_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/e481d366-922c-458c-a217-63852f3138c9)
 
 The second level is kept in magenta tones, whilst data-chan is depicted in yellow.
+
 ![magenta_tileset_level_2_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/cc3c4732-e74e-4468-a76f-e7a5b7854350)
 
 The third level is mostly green with yellow/golden traces, and grey data-chans.
+
 ![green_tileset_level_3_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/5552e315-0708-4134-9234-538e7c2295e0)
 
 The fourth level being mostly black with silver corroded traces, and a corroded data-chan.
+
 ![corroded_tileset_level_4_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/cdb5fd4d-10e8-42a1-8f31-d9416454ae11)
 
 Since one of the games main mechanics is making use of the gravity switching system, the different gravity zones have to be somewhat differentiated. The most fitting solution for that are traces, which would furthermore underline the setting in the PCB-looking cyberspace. In order to achieve that, the traces primarily either ron from left to right, up and down, and vice versa, with some small variantions as in 45 degree "bridges" in order to appear less static, plus to better guide the player towards the objectives.
