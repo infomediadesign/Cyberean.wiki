@@ -443,7 +443,16 @@ Everything outside the actual ongoings of the level will be provided through an 
 
 ### VIII.2.1 Cues & Feedback
 
-The audioscape is to be kept relatively minimal as to not a) distract the player and b) take away from the music.
+Our approach to sound design revolves around subtlety and nuance. The soundscape in Cyberean serves as a dynamic backdrop to the player's actions. When it comes to critical moments like deploying bombs or encountering malware, subtle audio cues will accentuate these actions. These sounds are crafted to enhance the gameplay experience, providing auditory feedback that reinforces the impact of each action. To maintain a harmonious balance with the music, the in-game sounds are intentionally understated. They do not compete with the music but rather complement it. This approach ensures that the music remains the primary focus.
+
+For the sounds in the Main Menu, we've taken direct elements from the main menu music track and raised them by two octaves for enhanced clarity. By extracting these sounds directly from the song itself, we've seamlessly integrated them with the music. This not only enhances the auditory experience but also ensures that the sounds harmonize seamlessly with the music, creating a cohesive and immersive atmosphere from the very moment you enter the game. Furthermore, as you navigate the main menu, the sounds dynamically shift between the left and right sides of your headphones or speakers depending on the key you press. This spatial audio design adds an extra layer of interactivity, allowing you to engage with the soundscape as you explore the menu options.
+
+Main menu controlling sound:
+https://tinyurl.com/24pknll8
+
+Main menu confirm sound:
+https://tinyurl.com/2xo3ufe4
+
 
 The player/avatar himself will cause five distinct sounds, all caused by different interactions with the level environment:
 1. a basic tap sound when traversing already cleared tiles.
@@ -481,7 +490,25 @@ https://tinyurl.com/2aloav8z
 
 ### VIII.2.2 The Music
 
-The music will be composed in the DAW "Jummbox". The DAW has a built-in Chiptune and Synthesizer mixer which allows us to capture the dystopian/cyberpunk style. The music will be mainly based around the minor scale and will have characteristics of being futuristic, electronic, and catchy.
+The music in Cyberean plays a crucial role in immersing players into the dystopian cyberpunk world we've envisioned. It's not just background noise,it's a vital element that enhances the overall gaming experience.
+
+####Composition in Jummbox:
+
+Choosing the DAW "Jummbox" was a deliberate choice to align with the game's aesthetic. Jummbox's built-in Chiptune and Synthesizer mixer offer a perfect blend of retro-futuristic sounds, which are quintessential to the cyberpunk genre. These tools allow us to create music that resonates with the game's themes and setting.
+
+####Dystopian/Cyberpunk Style:
+
+The heart of our music is rooted in the minor scale, a tonality that inherently carries a sense of tension and unease. This choice mirrors the often gritty and somber nature of the cyberpunk world. We aim to convey the feeling of a society on the brink of collapse, where individuals navigate through a dystopian landscape filled with technological advancements and moral ambiguity. To capture the essence of a futuristic world, we heavily rely on electronic and synthesized sounds. These elements are essential for creating the sonic landscape of Cyberean, as they evoke a sense of innovation and technological immersion. 
+Our choice of root notes, primarily C and F#, plays a crucial role in reinforcing the cyberpunk ambiance. C and F# resonate with a futuristic vibe. These notes bring an otherworldly and avant-garde quality to the music, aligning with the advanced technology and high-tech environments often found in cyberpunk settings. Also, the combination of C and F# contributes to the overall mood of the music. C, as a root note, provides stability, while F# adds a sense of edginess and unpredictability. This blend of stability and tension enhances the emotional impact of the soundtrack, helping to immerse players in the cyberpunk narrative. They create a sonic landscape that feels innovative, reflecting the cutting-edge nature of the genre's worlds.
+
+While our primary focus is on creating an atmospheric and immersive soundtrack, we also understand the importance of memorable and catchy melodies. These hooks provide players with something to latch onto and can enhance their emotional connection to the game. By crafting distinctive, ear-catching motifs, we aim to leave a lasting impact on players long after they've put down their controllers.
+
+####Music as a Key Gameplay Element:
+
+In Cyberean, music plays a dual role, serving both as an atmospheric backdrop and a central gameplay element. As players collect notes within the game, a unique and innovative concept unfolds: the music dynamically expands, introducing a new level of immersion and interaction. These collected notes aren't mere tokens, they serve as the fundamental building blocks of the in-game soundtrack, transforming players from passive listeners into active contributors to the music's creation. This fusion of gameplay and musical development deepens players' emotional connection to the world of Cyberean.
+
+Furthermore, the music in Cyberean not only connects players to the game world but also rewards their actions. The act of collecting notes becomes a fulfilling experience as players immediately witness the effects of their efforts in the form of musical growth. This synthesis of gameplay, music, and reward mechanics forms a cohesive and engaging experience that is central to the unique appeal of Cyberean.
+
 
 #### Main Menu/Theme Song
 
@@ -510,7 +537,6 @@ https://tinyurl.com/2m4km2me
 #### Credits Song
 
 https://tinyurl.com/29244jmu
-
 
 # IX Technicalities
 
