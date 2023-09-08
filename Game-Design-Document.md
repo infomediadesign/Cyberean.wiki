@@ -447,10 +447,12 @@ Enemies will be silent with the exception of the destructive effects they might 
 
 * the cryptobomb explosion
 >An appropriate oldschool explosion sound.
+
 https://tinyurl.com/24ma6j4p
 
 * the Malware dispersion
 >A 'cyber' fading sound; compare e.g. Ganon's magic projectiles in **_Zelda: A Link to the Past_**.
+
 https://tinyurl.com/2aloav8z
 
 ### VIII.2.2 The Music
