@@ -52,11 +52,15 @@ After succesfully clearing the first level, Vasily gets to meet Igor near a form
 
 > He seems unshakable, but the breakup of the band has hit him hard. While he doesn't struggle to get by on the streets of Neosibirsk he feels like he let a stupid little thing ruin the best thing he had in life.
 
+![igor600](https://github.com/infomediadesign/Cyberean/assets/126559928/b851471a-a0f3-46ed-b20f-01f12f30ce9b)
+
 ***
 
 Clearing level 2 lets Vasily (and Igor) find Anastasja in an underground cybernetics workshop deep in downtown Neosibirsk, who seems not all that affected by the sudden reappearance of her old friends. After a short while, the facade cracks, though, and she let's through she missed them _a lot_ and is relieved to see them safe and sound after what seems to be going on currently regarding their past.
 
 > Anastasja was not only a musical pillar of Cyberean: she also made sure that they never needed to pay a technician as she is able to fix pretty much anything that might need fixing - including the band itself with her big sister aura.
+
+![nastja600](https://github.com/infomediadesign/Cyberean/assets/126559928/259f96ec-e281-4e99-bea2-4db9bb0373ab)
 
 > She, too, saw the band as her new family and is having regrets over not trying harder to keep them together.
 
@@ -68,6 +72,8 @@ Further he admits he actually got contacted by a corp employee who warned him to
 
 > Alexey was always a little too cool for all this. He just joined the band because he got bored at home and stuck with it because they really relied on his guitar solos... 
 Well, that's what he claims at least. In reality he's the most tame of the bunch but you didn't hear that from me.
+
+![alexey600](https://github.com/infomediadesign/Cyberean/assets/126559928/933e54b4-df89-4ada-96fd-60c89d3ce1ac)
 
 > He tried as best as he could to paint over his more rebellious side in the years after the band splitup, but deep down he still craves the attention and the prestiguous image of the rockstar he once was - and saw himself as btw - and despises the fact he let it all go to nothing because of something so minuscule.
 
@@ -85,6 +91,8 @@ Koshka only reveals that their music isn't lost at all (on the contrary, the sec
 
 > Koshka really didn't have much of a choice when it came to joining Cyberean - he basically got dragged in by Igor who had grown just a little bit attached to the cat boy for whatever reason. But better don't ask the band's inconspicuous trickster character why he really wears the mask when he disappears into some of Neosibirsks more shady districts.
 
+![koshka600](https://github.com/infomediadesign/Cyberean/assets/126559928/b82e3efc-6eb7-4eac-a084-7fe458af083a)
+
 Eventually, the group ends up on the platforms of the next metro station and - one after the other - they take their leave, only agreeing to stay in touch and maybe, eventually, coming together again to change things for the better.
 
 # III Visual Style
@@ -93,6 +101,8 @@ Since Boulderdash was used as a reference point, the desicion to keep a somewhat
 As for the sigle tile size, 32x32 seemed like the perfect fit, enabling us to portrait a bit more detail, whilst stil staying true to the "retro" aesthetic.
 
 ## III.1 Colour palette 
+
+![palette](https://github.com/infomediadesign/Cyberean/assets/126559928/0ff001f4-9124-4a93-9e53-6ed4a6f4a31d)
 
 In order to somewhat stay true to the retro setting, whilst still conveying a sense of the neon-cyberpunk look required by our setting, the choice was made to include 64 colours.
 Since the setting of choice is a future dystopian version of Sibiria, we chose to put an emphasis on cooler blue shades, which beautifully contrast to ne more neon and warm orangy shades. Overall the palette consists of 16 base colours, plus one lighter and two darker variants each. Moreover, we tried to include a warm, as well as an cool undertone for each colour (if found necessary).
@@ -105,9 +115,16 @@ As for the single elements (e.g. "walls") we tried to keep it as "mechanical" lo
 Story wise, the player dives deeper and deeper into the cyberspace. In order to convey this, we decided to colour code the different levels. Meaning, the further the player progresses, the deeper he ventures into the cyberspace. The first level is how the colours were originally intended; completeing it grants the player to advance to the next level, where some of the PCBs protective coating has worn off; the third level now showing the true colours usually seen in - at least retro - PCBs; the fourth level showing signs of severe corrision, although styalized in green instead of the usual rusty orange tones.
 
 The first level is kept in mostly blue tones, with the "boulder" data-chan being orange in oder to visually stand out more.
+![blue_tileset_level_1_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/e481d366-922c-458c-a217-63852f3138c9)
+
 The second level is kept in magenta tones, whilst data-chan is depicted in yellow.
+![magenta_tileset_level_2_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/cc3c4732-e74e-4468-a76f-e7a5b7854350)
+
 The third level is mostly green with yellow/golden traces, and grey data-chans.
+![green_tileset_level_3_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/5552e315-0708-4134-9234-538e7c2295e0)
+
 The fourth level being mostly black with silver corroded traces, and a corroded data-chan.
+![corroded_tileset_level_4_selina](https://github.com/infomediadesign/Cyberean/assets/126559928/cdb5fd4d-10e8-42a1-8f31-d9416454ae11)
 
 Since one of the games main mechanics is making use of the gravity switching system, the different gravity zones have to be somewhat differentiated. The most fitting solution for that are traces, which would furthermore underline the setting in the PCB-looking cyberspace. In order to achieve that, the traces primarily either ron from left to right, up and down, and vice versa, with some small variantions as in 45 degree "bridges" in order to appear less static, plus to better guide the player towards the objectives.
 
